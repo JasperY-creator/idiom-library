@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-11-28T05:48:49.532983+00:00",
+  "featured": [
+    {
+      "title": "I can't speak. Here's how I get people to listen",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/jessica_irwin_i_can_t_speak_here_s_how_i_get_people_to_listen",
+      "embed": "https://embed.ted.com/talks/jessica_irwin_i_can_t_speak_here_s_how_i_get_people_to_listen",
+      "guide": "Jessica Irwin 是一位摄影师、艺术家和作家，她天生患有脑瘫，无法说话。在这个演讲中，她分享了自己如何通过其他方式与人沟通、如何让别人听到自己的声音。适合在聊沟通技巧、残障人士的日常生活、或者如何克服偏见时参考。",
+      "points": [
+        {
+          "phrase": "get people to listen",
+          "example": "她学会了用眼神和手势来让别人倾听她的想法。"
+        },
+        {
+          "phrase": "be nonverbal",
+          "example": "他因为生病而暂时无法说话，只能用手写板交流。"
+        },
+        {
+          "phrase": "find a way to communicate",
+          "example": "即使语言不通，我们也能找到沟通的方式。"
+        }
+      ]
+    },
+    {
+      "title": "How video games can power up your parenting",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/hannah_boquet_how_video_games_can_power_up_your_parenting",
+      "embed": "https://embed.ted.com/talks/hannah_boquet_how_video_games_can_power_up_your_parenting",
+      "guide": "很多家长为孩子沉迷游戏而头疼，但 Hannah Boquet 提出，游戏时间也可以变成亲子连接的机会。她分享了一些实用的方法，把屏幕时间转化为互动和沟通的桥梁。适合在聊家庭教育、亲子关系、或者如何与青少年相处时参考。",
+      "points": [
+        {
+          "phrase": "power up",
+          "example": "这个新策略可以为你的育儿方式注入活力。"
+        },
+        {
+          "phrase": "turn screen time into an opportunity",
+          "example": "我们可以把看手机的时间变成学习新知识的机会。"
+        },
+        {
+          "phrase": "connect with someone",
+          "example": "通过一起玩游戏，父亲和儿子建立了更好的连接。"
+        }
+      ]
+    },
+    {
+      "title": "Why great art requires risk",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/alex_van_halen_david_lee_roth_robert_vargas_why_great_art_requires_risk",
+      "embed": "https://embed.ted.com/talks/alex_van_halen_david_lee_roth_robert_vargas_why_great_art_requires_risk",
+      "guide": "传奇摇滚乐队 Van Halen 的两位核心成员与视觉艺术家 Robert Vargas 对谈，分享他们对艺术创作中冒险精神的理解。演讲轻松有趣，充满音乐和艺术的故事。适合在聊创造力、艺术、或者个人成长时参考。",
+      "points": [
+        {
+          "phrase": "take a risk",
+          "example": "想要做出伟大的作品，你必须敢于冒险。"
+        },
+        {
+          "phrase": "push the boundaries",
+          "example": "这位导演总是推动电影的边界，尝试新的叙事方式。"
+        },
+        {
+          "phrase": "step out of your comfort zone",
+          "example": "学习一门新语言需要你走出舒适区。"
+        }
+      ]
+    }
+  ],
+  "allCount": 6
+}
