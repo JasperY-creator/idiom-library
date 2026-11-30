@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-29T04:57:19.613607+00:00",
+  "updatedAt": "2026-11-30T05:36:00.595176+00:00",
   "issues": [
+    {
+      "date": "2026-11-29",
+      "count": 3,
+      "titles": [
+        "How to make friends (and keep them)",
+        "How to rewire your brain — and find your flow",
+        "Your phone is disgusting. Here's how to clean it"
+      ],
+      "slugs": [
+        "sheridan_voysey_how_to_make_friends_and_keep_them",
+        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+        "lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it"
+      ]
+    },
     {
       "date": "2026-11-28",
       "count": 3,
@@ -80,26 +94,6 @@
       ]
     },
     {
-      "date": "2026-11-21",
-      "count": 1,
-      "titles": [
-        "Your phone is disgusting. Here's how to clean it | Lotti Tajouri"
-      ],
-      "slugs": [
-        "lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "count": 1,
-      "titles": [
-        "How to rewire your brain — and find your flow"
-      ],
-      "slugs": [
-        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow"
-      ]
-    },
-    {
       "date": "2026-11-17",
       "count": 1,
       "titles": [
@@ -117,16 +111,6 @@
       ],
       "slugs": [
         "felix_hol_the_surprising_beauty_of_mosquitos"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "count": 1,
-      "titles": [
-        "How to make friends (and keep them) | Sheridan Voysey"
-      ],
-      "slugs": [
-        "sheridan_voysey_how_to_make_friends_and_keep_them"
       ]
     }
   ]

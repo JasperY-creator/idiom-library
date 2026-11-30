@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-11-29T04:57:19.612537+00:00",
+  "featured": [
+    {
+      "title": "How to make friends (and keep them)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "guide": "这个演讲探讨了现代人面临的“友谊衰退”现象，并给出了建立和维持友谊的实用建议。适合在聊人际关系、社交焦虑或如何经营长久友谊时参考。",
+      "points": [
+        {
+          "phrase": "friendship recession",
+          "example": "专家指出，年轻人中普遍存在“友谊衰退”现象，很多人感到孤独。"
+        },
+        {
+          "phrase": "reach out to",
+          "example": "如果你很久没联系朋友了，不妨主动伸出援手，约他出来喝杯咖啡。"
+        },
+        {
+          "phrase": "be there for someone",
+          "example": "真正的朋友会在你需要的时候陪伴你，而不是只在你风光时出现。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "神经科学家探讨了控制欲与心流状态之间的悖论：越想控制一切，越难进入专注流畅的状态。适合聊压力管理、工作效率或如何获得心流体验时参考。",
+      "points": [
+        {
+          "phrase": "grip a little tighter",
+          "example": "当生活充满不确定性时，人们往往会本能地抓得更紧，但这反而增加了焦虑。"
+        },
+        {
+          "phrase": "let go of control",
+          "example": "学会放下控制欲，你可能会发现事情反而进展得更顺利。"
+        },
+        {
+          "phrase": "get into a flow state",
+          "example": "当你完全沉浸在一项任务中时，你就进入了心流状态，时间仿佛停止了。"
+        }
+      ]
+    },
+    {
+      "title": "Your phone is disgusting. Here's how to clean it",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
+      "embed": "https://embed.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
+      "guide": "分子生物学家揭示了手机有多脏，并给出了清洁手机的实用建议。适合聊日常卫生习惯、健康生活或科技产品使用习惯时参考。",
+      "points": [
+        {
+          "phrase": "gaping hole",
+          "example": "我们的日常卫生习惯中存在一个巨大的漏洞：我们从不清洁手机。"
+        },
+        {
+          "phrase": "scrub something clean",
+          "example": "饭前便后要彻底洗手，把细菌洗掉。"
+        },
+        {
+          "phrase": "a breeding ground for bacteria",
+          "example": "手机屏幕温暖潮湿，是细菌滋生的温床。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}
