@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-11-30T05:36:00.593483+00:00",
+  "updatedAt": "2026-12-01T13:32:59.911040+00:00",
   "featured": [
     {
       "title": "How to make friends (and keep them)",
       "source": "TED",
       "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
       "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
-      "guide": "这个演讲聊的是现代人的“友谊衰退”现象，以及如何主动建立和维持真正的朋友关系。适合在聊社交、孤独感或人际关系时参考，内容实用又接地气。",
+      "guide": "这个演讲聊的是现代人普遍面临的“友谊衰退”问题——为什么我们越来越难交到真朋友，又该如何维系已有的关系。适合在聊人际关系、社交焦虑或成年后交友困境时参考。",
       "points": [
         {
           "phrase": "friendship recession",
-          "example": "很多人感到孤独，专家称这种现象为“友谊衰退”。"
+          "example": "很多人感叹成年后朋友越来越少，这被称为“友谊衰退”。"
         },
         {
           "phrase": "reach out to someone",
-          "example": "如果你很久没联系朋友了，不妨主动联系一下对方。"
+          "example": "如果你很久没联系老朋友了，不妨主动问候一下。"
         },
         {
-          "phrase": "be there for each other",
-          "example": "真正的朋友会在彼此需要的时候互相支持。"
+          "phrase": "make time for",
+          "example": "维系友谊需要刻意留出时间，而不是等有空再说。"
         }
       ]
     },
@@ -27,19 +27,19 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
       "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "guide": "神经科学家探讨了一个有趣的悖论：你越想控制一切，反而越容易焦虑。演讲介绍了如何通过调整大脑来进入“心流”状态，适合聊个人成长、情绪管理或效率提升时引用。",
+      "guide": "神经科学家探讨了一个有趣的悖论：你越想控制一切，反而越容易焦虑；学会放手，大脑才能进入“心流”状态。适合聊压力管理、专注力或自我成长时引用。",
       "points": [
         {
+          "phrase": "grip a little tighter",
+          "example": "面对不确定性，我们常本能地想要抓得更紧，结果却更累。"
+        },
+        {
           "phrase": "let go of control",
-          "example": "有时候你需要放下控制欲，才能更好地应对不确定性。"
+          "example": "学会放下控制欲，反而能让你更专注当下。"
         },
         {
-          "phrase": "get into a flow state",
-          "example": "当你完全沉浸在一项任务中时，你就进入了心流状态。"
-        },
-        {
-          "phrase": "rewire your brain",
-          "example": "通过练习正念，你可以重新塑造大脑的神经通路。"
+          "phrase": "find your flow",
+          "example": "做自己擅长又喜欢的事，更容易找到心流状态。"
         }
       ]
     },
@@ -48,19 +48,19 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
       "embed": "https://embed.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
-      "guide": "分子生物学家告诉你，手机可能比手还脏，并给出实用的清洁建议。话题贴近日常生活，适合聊卫生习惯、健康小知识时轻松引入。",
+      "guide": "分子生物学家告诉你：手机可能比马桶圈还脏，而我们几乎从不清洁它。演讲轻松有趣，适合聊日常卫生、健康习惯或科技产品时分享。",
       "points": [
         {
-          "phrase": "hygiene routine",
-          "example": "洗手是我们日常卫生习惯的一部分，但手机清洁常被忽略。"
-        },
-        {
-          "phrase": "a gaping hole",
-          "example": "我们的清洁流程中存在一个巨大的漏洞：从来不清洁手机。"
+          "phrase": "gaping hole",
+          "example": "我们的卫生习惯里有个巨大的漏洞——从不清洁手机。"
         },
         {
           "phrase": "scrub something clean",
-          "example": "你认真搓洗手部，却忘了手机表面也藏着大量细菌。"
+          "example": "饭前便后要仔细搓洗手部，但手机却常被忽略。"
+        },
+        {
+          "phrase": "make a habit of",
+          "example": "养成每天擦拭手机的习惯，能减少细菌传播。"
         }
       ]
     }
