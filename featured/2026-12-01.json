@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-01T13:32:59.911040+00:00",
+  "featured": [
+    {
+      "title": "How to make friends (and keep them)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "guide": "这个演讲聊的是现代人普遍面临的“友谊衰退”问题——为什么我们越来越难交到真朋友，又该如何维系已有的关系。适合在聊人际关系、社交焦虑或成年后交友困境时参考。",
+      "points": [
+        {
+          "phrase": "friendship recession",
+          "example": "很多人感叹成年后朋友越来越少，这被称为“友谊衰退”。"
+        },
+        {
+          "phrase": "reach out to someone",
+          "example": "如果你很久没联系老朋友了，不妨主动问候一下。"
+        },
+        {
+          "phrase": "make time for",
+          "example": "维系友谊需要刻意留出时间，而不是等有空再说。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "神经科学家探讨了一个有趣的悖论：你越想控制一切，反而越容易焦虑；学会放手，大脑才能进入“心流”状态。适合聊压力管理、专注力或自我成长时引用。",
+      "points": [
+        {
+          "phrase": "grip a little tighter",
+          "example": "面对不确定性，我们常本能地想要抓得更紧，结果却更累。"
+        },
+        {
+          "phrase": "let go of control",
+          "example": "学会放下控制欲，反而能让你更专注当下。"
+        },
+        {
+          "phrase": "find your flow",
+          "example": "做自己擅长又喜欢的事，更容易找到心流状态。"
+        }
+      ]
+    },
+    {
+      "title": "Your phone is disgusting. Here's how to clean it",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
+      "embed": "https://embed.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
+      "guide": "分子生物学家告诉你：手机可能比马桶圈还脏，而我们几乎从不清洁它。演讲轻松有趣，适合聊日常卫生、健康习惯或科技产品时分享。",
+      "points": [
+        {
+          "phrase": "gaping hole",
+          "example": "我们的卫生习惯里有个巨大的漏洞——从不清洁手机。"
+        },
+        {
+          "phrase": "scrub something clean",
+          "example": "饭前便后要仔细搓洗手部，但手机却常被忽略。"
+        },
+        {
+          "phrase": "make a habit of",
+          "example": "养成每天擦拭手机的习惯，能减少细菌传播。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}
