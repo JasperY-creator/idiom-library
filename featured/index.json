@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-02T19:35:25.719333+00:00",
+  "updatedAt": "2026-12-03T23:10:27.883055+00:00",
   "issues": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "count": 3,
       "titles": [
         "How to make friends (and keep them)",
         "How to rewire your brain — and find your flow",
-        "Your phone is disgusting. Here's how to clean it"
+        "The pursuit of happiness requires free time"
       ],
       "slugs": [
         "sheridan_voysey_how_to_make_friends_and_keep_them",
         "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+        "danielle_roberts_the_pursuit_of_happiness_requires_free_time"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1,
+      "titles": [
+        "Your phone is disgusting. Here's how to clean it"
+      ],
+      "slugs": [
         "lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it"
       ]
     },
@@ -31,15 +41,13 @@
     },
     {
       "date": "2026-11-26",
-      "count": 3,
+      "count": 2,
       "titles": [
         "How people are using AI to grieve, love and connect",
-        "The pursuit of happiness requires free time",
         "Can you spot the lies in your news feed?"
       ],
       "slugs": [
         "jennifer_cearns_how_people_are_using_ai_to_grieve_love_and_connect",
-        "danielle_roberts_the_pursuit_of_happiness_requires_free_time",
         "laura_smythe_can_you_spot_the_lies_in_your_news_feed"
       ]
     },
