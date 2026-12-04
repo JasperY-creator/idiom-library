@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-03T23:10:27.876682+00:00",
+  "featured": [
+    {
+      "title": "How to make friends (and keep them)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "guide": "这个演讲聊的是现代人普遍面临的“友谊荒”，讲者分享了如何主动建立并维护一段长久友谊的实用方法。适合和朋友、同事聊人际关系、社交焦虑或者孤独感的时候拿出来讨论。",
+      "points": [
+        {
+          "phrase": "friendship recession",
+          "example": "很多人正经历一场“友谊衰退”，身边能说心里话的人越来越少。"
+        },
+        {
+          "phrase": "reach out to someone",
+          "example": "如果你很久没联系老朋友了，不妨主动伸出援手，发个消息问候一下。"
+        },
+        {
+          "phrase": "at 2am",
+          "example": "真正的朋友是那种你凌晨两点遇到麻烦也敢打电话的人。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "神经科学家 Heather Berlin 探讨了一个有趣的悖论：你越想控制一切，反而越容易失控。她分享了如何通过调整大脑回路来进入“心流”状态，适合聊工作压力、专注力或者个人成长时参考。",
+      "points": [
+        {
+          "phrase": "grip a little tighter",
+          "example": "当生活充满不确定性时，人往往会本能地抓得更紧，结果却更焦虑。"
+        },
+        {
+          "phrase": "find your flow",
+          "example": "找到你的心流状态，做事会事半功倍，也更容易感到满足。"
+        },
+        {
+          "phrase": "rewire your brain",
+          "example": "通过刻意练习，你可以重塑大脑的神经连接，改变旧有的思维习惯。"
+        }
+      ]
+    },
+    {
+      "title": "The pursuit of happiness requires free time",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/danielle_roberts_the_pursuit_of_happiness_requires_free_time",
+      "embed": "https://embed.ted.com/talks/danielle_roberts_the_pursuit_of_happiness_requires_free_time",
+      "guide": "这个短小精悍的演讲指出，追求幸福的前提是拥有自由支配的时间，而不是被日程表塞满。适合聊工作与生活平衡、时间管理或者“瞎忙”话题时引用。",
+      "points": [
+        {
+          "phrase": "short on time",
+          "example": "如果你总觉得时间不够用，也许该重新审视一下自己的优先级。"
+        },
+        {
+          "phrase": "free time",
+          "example": "真正的自由时间不是刷手机的碎片时间，而是可以自主安排的空闲。"
+        },
+        {
+          "phrase": "pursuit of happiness",
+          "example": "追求幸福不是拼命填满每一分钟，而是留出空白让自己喘口气。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}
