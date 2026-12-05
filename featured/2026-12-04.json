@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-04T12:23:51.809840+00:00",
+  "featured": [
+    {
+      "title": "How to make friends (and keep them)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "guide": "这个演讲聊的是现代人普遍面临的“友谊衰退”问题，讲者分享了自己关于如何建立和维持友谊的实用建议。适合在聊人际关系、社交焦虑或孤独感的时候参考，看完会让人想主动联系老朋友。",
+      "points": [
+        {
+          "phrase": "friendship recession",
+          "example": "很多人说现在正经历一场“友谊衰退”，大家都太忙了。"
+        },
+        {
+          "phrase": "reach out to someone",
+          "example": "如果你很久没联系朋友了，不妨主动伸出援手。"
+        },
+        {
+          "phrase": "at 2am",
+          "example": "真正的朋友是那种你凌晨两点也能打电话的人。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "神经科学家探讨了一个有趣的悖论：你越想控制一切，反而越焦虑。演讲教我们如何通过调整大脑的运作方式，进入那种全神贯注的“心流”状态。适合聊工作压力、情绪管理或自我提升时参考。",
+      "points": [
+        {
+          "phrase": "rewire your brain",
+          "example": "通过刻意练习，你可以重新连接大脑的神经通路。"
+        },
+        {
+          "phrase": "grip a little tighter",
+          "example": "当生活变得不确定时，我们往往会抓得更紧。"
+        },
+        {
+          "phrase": "find your flow",
+          "example": "做自己喜欢的事时，很容易找到心流状态。"
+        }
+      ]
+    },
+    {
+      "title": "Your phone is disgusting. Here's how to clean it",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
+      "embed": "https://embed.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
+      "guide": "分子生物学家告诉我们，手机可能比马桶圈还脏，而我们却很少清洁它。演讲用轻松有趣的方式讲了手机卫生的重要性，以及简单有效的清洁方法。适合聊日常健康习惯、科技产品使用等话题时参考。",
+      "points": [
+        {
+          "phrase": "gaping hole",
+          "example": "我们的卫生习惯里有一个巨大的漏洞：从来不清洁手机。"
+        },
+        {
+          "phrase": "scrub your hands clean",
+          "example": "我们把手洗得干干净净，却把手机带进了厨房。"
+        },
+        {
+          "phrase": "a breeding ground for bacteria",
+          "example": "手机屏幕其实是细菌滋生的温床。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}

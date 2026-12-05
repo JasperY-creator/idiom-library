@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-04T12:23:51.811048+00:00",
+  "updatedAt": "2026-12-05T05:34:23.137072+00:00",
   "issues": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "count": 3,
       "titles": [
         "How to make friends (and keep them)",
         "How to rewire your brain — and find your flow",
-        "The pursuit of happiness requires free time"
+        "Your phone is disgusting. Here's how to clean it"
       ],
       "slugs": [
         "sheridan_voysey_how_to_make_friends_and_keep_them",
         "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-        "danielle_roberts_the_pursuit_of_happiness_requires_free_time"
+        "lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it"
       ]
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "count": 1,
       "titles": [
-        "Your phone is disgusting. Here's how to clean it"
+        "The pursuit of happiness requires free time"
       ],
       "slugs": [
-        "lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it"
+        "danielle_roberts_the_pursuit_of_happiness_requires_free_time"
       ]
     },
     {

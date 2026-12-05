@@ -1,69 +1,69 @@
 {
-  "updatedAt": "2026-12-04T12:23:51.809840+00:00",
+  "updatedAt": "2026-12-05T05:34:23.135202+00:00",
   "featured": [
     {
-      "title": "How to make friends (and keep them)",
+      "title": "How to build your support network",
       "source": "TED",
-      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
-      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
-      "guide": "这个演讲聊的是现代人普遍面临的“友谊衰退”问题，讲者分享了自己关于如何建立和维持友谊的实用建议。适合在聊人际关系、社交焦虑或孤独感的时候参考，看完会让人想主动联系老朋友。",
+      "link": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
+      "embed": "https://embed.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
+      "guide": "医生Raj Panjabi结合自己逃离内战和领导美国疫情应对的经历，分享如何建立关键时刻能依靠的支持网络。适合聊人际关系、心理健康或团队协作时参考。",
       "points": [
         {
-          "phrase": "friendship recession",
-          "example": "很多人说现在正经历一场“友谊衰退”，大家都太忙了。"
+          "phrase": "navigate crises",
+          "example": "在职业生涯中，我们都需要学会navigate crises。"
         },
         {
-          "phrase": "reach out to someone",
-          "example": "如果你很久没联系朋友了，不妨主动伸出援手。"
+          "phrase": "lean on",
+          "example": "当你感到压力大时，不要害怕lean on你的朋友和家人。"
         },
         {
-          "phrase": "at 2am",
-          "example": "真正的朋友是那种你凌晨两点也能打电话的人。"
+          "phrase": "build a support network",
+          "example": "刚到一个新城市，主动build a support network会让你更快适应。"
         }
       ]
     },
     {
-      "title": "How to rewire your brain — and find your flow",
+      "title": "A comedian's plan to break out of the algorithm",
       "source": "TED",
-      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "guide": "神经科学家探讨了一个有趣的悖论：你越想控制一切，反而越焦虑。演讲教我们如何通过调整大脑的运作方式，进入那种全神贯注的“心流”状态。适合聊工作压力、情绪管理或自我提升时参考。",
+      "link": "https://www.ted.com/talks/george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
+      "embed": "https://embed.ted.com/talks/george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
+      "guide": "喜剧演员George Civeris用幽默的方式探讨如何跳出互联网信息茧房和小众亚文化，重新连接真实世界。适合聊社交媒体、算法推荐或文化现象时参考。",
       "points": [
         {
-          "phrase": "rewire your brain",
-          "example": "通过刻意练习，你可以重新连接大脑的神经通路。"
+          "phrase": "break out of",
+          "example": "为了拓宽视野，我们应该主动break out of自己的舒适区。"
         },
         {
-          "phrase": "grip a little tighter",
-          "example": "当生活变得不确定时，我们往往会抓得更紧。"
+          "phrase": "niche subcultures",
+          "example": "互联网让各种niche subcultures得以蓬勃发展。"
         },
         {
-          "phrase": "find your flow",
-          "example": "做自己喜欢的事时，很容易找到心流状态。"
+          "phrase": "quick-witted",
+          "example": "他quick-witted的反应让整个对话充满笑声。"
         }
       ]
     },
     {
-      "title": "Your phone is disgusting. Here's how to clean it",
+      "title": "The clean energy juggernaut you didn’t know about",
       "source": "TED",
-      "link": "https://www.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
-      "embed": "https://embed.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it",
-      "guide": "分子生物学家告诉我们，手机可能比马桶圈还脏，而我们却很少清洁它。演讲用轻松有趣的方式讲了手机卫生的重要性，以及简单有效的清洁方法。适合聊日常健康习惯、科技产品使用等话题时参考。",
+      "link": "https://www.ted.com/talks/barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about",
+      "embed": "https://embed.ted.com/talks/barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about",
+      "guide": "Barry Smitherman揭示得克萨斯州在石油天然气之外，清洁能源发电量已超过一半的惊人事实。适合聊能源转型、环保科技或经济发展时参考。",
       "points": [
         {
-          "phrase": "gaping hole",
-          "example": "我们的卫生习惯里有一个巨大的漏洞：从来不清洁手机。"
+          "phrase": "zero-carbon sources",
+          "example": "越来越多的国家开始依赖zero-carbon sources来发电。"
         },
         {
-          "phrase": "scrub your hands clean",
-          "example": "我们把手洗得干干净净，却把手机带进了厨房。"
+          "phrase": "pump oil and gas",
+          "example": "这家公司每天pump oil and gas到全国各地的炼油厂。"
         },
         {
-          "phrase": "a breeding ground for bacteria",
-          "example": "手机屏幕其实是细菌滋生的温床。"
+          "phrase": "juggernaut",
+          "example": "这家初创公司已经成长为行业里的juggernaut。"
         }
       ]
     }
   ],
-  "allCount": 20
+  "allCount": 6
 }
