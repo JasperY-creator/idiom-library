@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-05T05:34:23.135202+00:00",
+  "updatedAt": "2026-12-06T05:13:57.315904+00:00",
   "featured": [
     {
       "title": "How to build your support network",
       "source": "TED",
       "link": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
       "embed": "https://embed.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
-      "guide": "医生Raj Panjabi结合自己逃离内战和领导美国疫情应对的经历，分享如何建立关键时刻能依靠的支持网络。适合聊人际关系、心理健康或团队协作时参考。",
+      "guide": "医生Raj Panjabi结合自己逃离内战和领导美国疫情防控的经历，分享如何建立和维系支持网络。适合聊人际关系、心理健康、危机应对等话题时参考。",
       "points": [
         {
           "phrase": "navigate crises",
-          "example": "在职业生涯中，我们都需要学会navigate crises。"
+          "example": "在职业生涯中，我们都需要学会navigate crises，才能保持稳定。"
         },
         {
           "phrase": "lean on",
@@ -18,7 +18,7 @@
         },
         {
           "phrase": "build a support network",
-          "example": "刚到一个新城市，主动build a support network会让你更快适应。"
+          "example": "刚到一个新城市，主动参加活动可以帮助你build a support network。"
         }
       ]
     },
@@ -27,19 +27,19 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
       "embed": "https://embed.ted.com/talks/george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
-      "guide": "喜剧演员George Civeris用幽默的方式探讨如何跳出互联网信息茧房和小众亚文化，重新连接真实世界。适合聊社交媒体、算法推荐或文化现象时参考。",
+      "guide": "喜剧演员George Civeris用幽默的方式探讨如何摆脱网络算法带来的信息茧房，以及修复美国政治等话题。适合聊社交媒体、网络文化、幽默表达等话题时参考。",
       "points": [
         {
           "phrase": "break out of",
-          "example": "为了拓宽视野，我们应该主动break out of自己的舒适区。"
+          "example": "我们应该努力break out of自己的舒适区，尝试新事物。"
         },
         {
-          "phrase": "niche subcultures",
-          "example": "互联网让各种niche subcultures得以蓬勃发展。"
+          "phrase": "niche internet subcultures",
+          "example": "了解niche internet subcultures可以帮助你理解年轻人的语言。"
         },
         {
           "phrase": "quick-witted",
-          "example": "他quick-witted的反应让整个对话充满笑声。"
+          "example": "他以quick-witted著称，总能在对话中迅速给出机智的回应。"
         }
       ]
     },
@@ -48,7 +48,7 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about",
       "embed": "https://embed.ted.com/talks/barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about",
-      "guide": "Barry Smitherman揭示得克萨斯州在石油天然气之外，清洁能源发电量已超过一半的惊人事实。适合聊能源转型、环保科技或经济发展时参考。",
+      "guide": "Barry Smitherman揭示德州在石油天然气之外，清洁能源发电占比已超过一半的惊人事实。适合聊能源转型、环保、经济发展等话题时参考。",
       "points": [
         {
           "phrase": "zero-carbon sources",
@@ -56,14 +56,14 @@
         },
         {
           "phrase": "pump oil and gas",
-          "example": "这家公司每天pump oil and gas到全国各地的炼油厂。"
+          "example": "这个地区历史上一直pump oil and gas，但现在正在转型。"
         },
         {
-          "phrase": "juggernaut",
-          "example": "这家初创公司已经成长为行业里的juggernaut。"
+          "phrase": "clean energy juggernaut",
+          "example": "中国在太阳能领域已成为clean energy juggernaut。"
         }
       ]
     }
   ],
-  "allCount": 6
+  "allCount": 7
 }

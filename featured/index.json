@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-05T05:34:23.137072+00:00",
+  "updatedAt": "2026-12-06T05:13:57.317246+00:00",
   "issues": [
+    {
+      "date": "2026-12-05",
+      "count": 3,
+      "titles": [
+        "How to build your support network",
+        "A comedian's plan to break out of the algorithm",
+        "The clean energy juggernaut you didn’t know about"
+      ],
+      "slugs": [
+        "raj_panjabi_how_to_build_your_support_network",
+        "george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
+        "barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about"
+      ]
+    },
     {
       "date": "2026-12-04",
       "count": 3,
