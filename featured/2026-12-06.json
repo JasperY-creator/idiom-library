@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-06T05:13:57.315904+00:00",
+  "featured": [
+    {
+      "title": "How to build your support network",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
+      "embed": "https://embed.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
+      "guide": "医生Raj Panjabi结合自己逃离内战和领导美国疫情防控的经历，分享如何建立和维系支持网络。适合聊人际关系、心理健康、危机应对等话题时参考。",
+      "points": [
+        {
+          "phrase": "navigate crises",
+          "example": "在职业生涯中，我们都需要学会navigate crises，才能保持稳定。"
+        },
+        {
+          "phrase": "lean on",
+          "example": "当你感到压力大时，不要害怕lean on你的朋友和家人。"
+        },
+        {
+          "phrase": "build a support network",
+          "example": "刚到一个新城市，主动参加活动可以帮助你build a support network。"
+        }
+      ]
+    },
+    {
+      "title": "A comedian's plan to break out of the algorithm",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
+      "embed": "https://embed.ted.com/talks/george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
+      "guide": "喜剧演员George Civeris用幽默的方式探讨如何摆脱网络算法带来的信息茧房，以及修复美国政治等话题。适合聊社交媒体、网络文化、幽默表达等话题时参考。",
+      "points": [
+        {
+          "phrase": "break out of",
+          "example": "我们应该努力break out of自己的舒适区，尝试新事物。"
+        },
+        {
+          "phrase": "niche internet subcultures",
+          "example": "了解niche internet subcultures可以帮助你理解年轻人的语言。"
+        },
+        {
+          "phrase": "quick-witted",
+          "example": "他以quick-witted著称，总能在对话中迅速给出机智的回应。"
+        }
+      ]
+    },
+    {
+      "title": "The clean energy juggernaut you didn’t know about",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about",
+      "embed": "https://embed.ted.com/talks/barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about",
+      "guide": "Barry Smitherman揭示德州在石油天然气之外，清洁能源发电占比已超过一半的惊人事实。适合聊能源转型、环保、经济发展等话题时参考。",
+      "points": [
+        {
+          "phrase": "zero-carbon sources",
+          "example": "越来越多的国家开始依赖zero-carbon sources来发电。"
+        },
+        {
+          "phrase": "pump oil and gas",
+          "example": "这个地区历史上一直pump oil and gas，但现在正在转型。"
+        },
+        {
+          "phrase": "clean energy juggernaut",
+          "example": "中国在太阳能领域已成为clean energy juggernaut。"
+        }
+      ]
+    }
+  ],
+  "allCount": 7
+}
