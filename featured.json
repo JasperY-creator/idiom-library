@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-07T05:38:51.899953+00:00",
+  "updatedAt": "2026-12-08T09:20:06.120714+00:00",
   "featured": [
-    {
-      "title": "How to make friends (and keep them)",
-      "source": "TED",
-      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
-      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
-      "guide": "这个演讲探讨了现代社会的“友谊衰退”现象，并给出了如何建立和维持深厚友谊的实用建议。适合在聊人际关系、社交焦虑或孤独感时参考，内容贴近生活，容易引发共鸣。",
-      "points": [
-        {
-          "phrase": "friendship recession",
-          "example": "很多人感到孤独，专家称之为“友谊衰退”，我们需要主动去维系关系。"
-        },
-        {
-          "phrase": "reach out to someone",
-          "example": "如果你很久没联系朋友了，不妨主动联系一下，哪怕只是简单问候。"
-        },
-        {
-          "phrase": "be there for someone",
-          "example": "真正的朋友是在你困难时陪伴你的人，而不是只在你风光时出现。"
-        }
-      ]
-    },
     {
       "title": "How to rewire your brain — and find your flow",
       "source": "TED",
       "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
       "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "guide": "神经科学家Heather Berlin探讨了一个有趣的悖论：你越想控制一切，反而越容易失控。她分享了如何通过改变大脑的运作方式，找到心流状态。适合在聊心理健康、压力管理或个人成长时参考。",
+      "guide": "神经科学家 Heather Berlin 探讨了一个有趣的悖论：你越想控制一切，反而越容易失控。她分享了如何通过调整大脑的运作方式，进入专注又放松的“心流”状态。适合在聊压力管理、效率提升或自我成长时引用。",
       "points": [
         {
-          "phrase": "let go of control",
-          "example": "有时候你需要放下控制欲，让事情自然发展，反而效果更好。"
+          "phrase": "grip a little tighter",
+          "example": "遇到不确定的事情时，我们常常会本能地 grip a little tighter，结果反而更焦虑。"
         },
         {
-          "phrase": "get into a flow state",
-          "example": "当你完全投入一项活动时，会进入心流状态，忘记时间的流逝。"
+          "phrase": "find your flow",
+          "example": "与其强迫自己集中注意力，不如创造一个合适的环境，自然就能 find your flow。"
         },
         {
           "phrase": "rewire your brain",
-          "example": "通过持续练习，你可以重塑大脑的神经连接，改变思维习惯。"
+          "example": "通过持续练习正念，你可以慢慢 rewire your brain，改变面对压力时的反应模式。"
+        }
+      ]
+    },
+    {
+      "title": "How to make friends (and keep them)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "guide": "友谊专家 Sheridan Voysey 提出我们正处在一场“友谊衰退”中，很多人连一个凌晨两点能打电话的朋友都没有。他分享了如何建立和维持真正的友谊，实用又温暖。适合在聊人际关系、孤独感或社交技巧时参考。",
+      "points": [
+        {
+          "phrase": "friendship recession",
+          "example": "现代人越来越忙，很多人都感受到了所谓的 friendship recession，朋友越来越少。"
+        },
+        {
+          "phrase": "call at 2am",
+          "example": "真正的朋友是那种你遇到麻烦时敢 call at 2am 的人。"
+        },
+        {
+          "phrase": "keep them",
+          "example": "交朋友不容易，但更难的是 keep them，需要双方都用心经营。"
         }
       ]
     },
@@ -48,19 +48,19 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/mila_rojas_what_kids_wish_their_parents_knew_about_fun",
       "embed": "https://embed.ted.com/talks/mila_rojas_what_kids_wish_their_parents_knew_about_fun",
-      "guide": "11岁的小演讲者Mila Rojas从孩子的视角出发，提醒大人们：玩耍和乐趣不是浪费时间，而是生活中不可或缺的一部分。适合在聊教育、亲子关系或工作生活平衡时参考，轻松有趣又有启发。",
+      "guide": "十一岁的 Mila Rojas 观察到大人们总是被日程和期望压得喘不过气，早就忘了纯粹为了好玩而玩是什么感觉。她用孩子的视角提醒我们：玩不是浪费时间，而是生活的重要部分。适合在聊教育、亲子关系或工作生活平衡时引用。",
       "points": [
         {
           "phrase": "just for fun",
-          "example": "我们做这件事不是为了赢，只是图个开心。"
+          "example": "周末我决定放下手机，去公园打球 just for fun，感觉整个人都轻松了。"
         },
         {
           "phrase": "buried under schedules",
-          "example": "大人们常常被日程表压得喘不过气，忘了给自己留点玩乐的时间。"
+          "example": "很多上班族 buried under schedules，连好好吃顿饭的时间都没有。"
         },
         {
-          "phrase": "make time for play",
-          "example": "无论多忙，都要挤出时间玩耍，这对大人和孩子都很重要。"
+          "phrase": "the pressure to",
+          "example": "孩子们常常感受到 the pressure to 表现得更好，却很少被允许自由玩耍。"
         }
       ]
     }

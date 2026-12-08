@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T05:38:51.901206+00:00",
+  "updatedAt": "2026-12-08T09:20:06.123291+00:00",
   "issues": [
+    {
+      "date": "2026-12-07",
+      "count": 3,
+      "titles": [
+        "How to make friends (and keep them)",
+        "How to rewire your brain — and find your flow",
+        "What kids wish their parents knew about fun"
+      ],
+      "slugs": [
+        "sheridan_voysey_how_to_make_friends_and_keep_them",
+        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+        "mila_rojas_what_kids_wish_their_parents_knew_about_fun"
+      ]
+    },
     {
       "date": "2026-12-06",
       "count": 3,
@@ -17,15 +31,11 @@
     },
     {
       "date": "2026-12-04",
-      "count": 3,
+      "count": 1,
       "titles": [
-        "How to make friends (and keep them)",
-        "How to rewire your brain — and find your flow",
         "Your phone is disgusting. Here's how to clean it"
       ],
       "slugs": [
-        "sheridan_voysey_how_to_make_friends_and_keep_them",
-        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
         "lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it"
       ]
     },
@@ -79,14 +89,12 @@
     },
     {
       "date": "2026-11-24",
-      "count": 3,
+      "count": 2,
       "titles": [
-        "What kids wish their parents knew about fun | Mila Rojas",
         "The couples therapists who nearly got divorced | Harville Hendrix",
         "The razor-thin line between contagion and connection | Dan Taberski (re-release)"
       ],
       "slugs": [
-        "mila_rojas_what_kids_wish_their_parents_knew_about_fun",
         "harville_hendrix_the_couples_therapists_who_nearly_got_divorced",
         "dan_taberski_the_razor_thin_line_between_contagion_and_connection"
       ]

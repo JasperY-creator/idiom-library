@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-07T05:38:51.899953+00:00",
+  "featured": [
+    {
+      "title": "How to make friends (and keep them)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "guide": "这个演讲探讨了现代社会的“友谊衰退”现象，并给出了如何建立和维持深厚友谊的实用建议。适合在聊人际关系、社交焦虑或孤独感时参考，内容贴近生活，容易引发共鸣。",
+      "points": [
+        {
+          "phrase": "friendship recession",
+          "example": "很多人感到孤独，专家称之为“友谊衰退”，我们需要主动去维系关系。"
+        },
+        {
+          "phrase": "reach out to someone",
+          "example": "如果你很久没联系朋友了，不妨主动联系一下，哪怕只是简单问候。"
+        },
+        {
+          "phrase": "be there for someone",
+          "example": "真正的朋友是在你困难时陪伴你的人，而不是只在你风光时出现。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "神经科学家Heather Berlin探讨了一个有趣的悖论：你越想控制一切，反而越容易失控。她分享了如何通过改变大脑的运作方式，找到心流状态。适合在聊心理健康、压力管理或个人成长时参考。",
+      "points": [
+        {
+          "phrase": "let go of control",
+          "example": "有时候你需要放下控制欲，让事情自然发展，反而效果更好。"
+        },
+        {
+          "phrase": "get into a flow state",
+          "example": "当你完全投入一项活动时，会进入心流状态，忘记时间的流逝。"
+        },
+        {
+          "phrase": "rewire your brain",
+          "example": "通过持续练习，你可以重塑大脑的神经连接，改变思维习惯。"
+        }
+      ]
+    },
+    {
+      "title": "What kids wish their parents knew about fun",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/mila_rojas_what_kids_wish_their_parents_knew_about_fun",
+      "embed": "https://embed.ted.com/talks/mila_rojas_what_kids_wish_their_parents_knew_about_fun",
+      "guide": "11岁的小演讲者Mila Rojas从孩子的视角出发，提醒大人们：玩耍和乐趣不是浪费时间，而是生活中不可或缺的一部分。适合在聊教育、亲子关系或工作生活平衡时参考，轻松有趣又有启发。",
+      "points": [
+        {
+          "phrase": "just for fun",
+          "example": "我们做这件事不是为了赢，只是图个开心。"
+        },
+        {
+          "phrase": "buried under schedules",
+          "example": "大人们常常被日程表压得喘不过气，忘了给自己留点玩乐的时间。"
+        },
+        {
+          "phrase": "make time for play",
+          "example": "无论多忙，都要挤出时间玩耍，这对大人和孩子都很重要。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}
