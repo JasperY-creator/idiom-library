@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T09:20:06.123291+00:00",
+  "updatedAt": "2026-12-09T08:57:20.816414+00:00",
   "issues": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "count": 3,
       "titles": [
-        "How to make friends (and keep them)",
         "How to rewire your brain — and find your flow",
+        "How to make friends (and keep them)",
         "What kids wish their parents knew about fun"
       ],
       "slugs": [
-        "sheridan_voysey_how_to_make_friends_and_keep_them",
         "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+        "sheridan_voysey_how_to_make_friends_and_keep_them",
         "mila_rojas_what_kids_wish_their_parents_knew_about_fun"
       ]
     },
