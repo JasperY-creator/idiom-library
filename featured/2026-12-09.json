@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-09T08:57:20.815010+00:00",
+  "featured": [
+    {
+      "title": "The 1-minute secret to forming a new habit",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "每年立flag却总是半途而废？这个演讲告诉你如何用“一分钟法则”轻松养成新习惯，告别挫败感。适合在聊自我提升、时间管理或新年计划时引用。",
+      "points": [
+        {
+          "phrase": "run out of motivation",
+          "example": "我经常在坚持了一周后就失去动力。"
+        },
+        {
+          "phrase": "creep in",
+          "example": "当计划没有进展时，焦虑感就会悄悄袭来。"
+        },
+        {
+          "phrase": "start strong",
+          "example": "她总是开局很猛，但难以持续。"
+        }
+      ]
+    },
+    {
+      "title": "How to make friends (and keep them)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
+      "guide": "你是否也觉得成年后交朋友越来越难？友谊专家剖析了“友谊衰退”现象，并给出实用建议。适合聊社交、人际关系或孤独感时参考。",
+      "points": [
+        {
+          "phrase": "friendship recession",
+          "example": "很多人正在经历友谊衰退，朋友圈越来越小。"
+        },
+        {
+          "phrase": "at 2am",
+          "example": "当你遇到麻烦时，凌晨两点能打电话给谁？"
+        },
+        {
+          "phrase": "keep them",
+          "example": "交朋友容易，但维持友谊需要用心经营。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "越是想控制一切，越容易焦虑？神经科学家揭示了一个悖论：放松控制反而能让你进入心流状态。适合聊心理健康、效率提升或应对不确定性时使用。",
+      "points": [
+        {
+          "phrase": "grip a little tighter",
+          "example": "当生活变得不确定时，我们往往会抓得更紧。"
+        },
+        {
+          "phrase": "find your flow",
+          "example": "当你完全沉浸在一件事中时，你就找到了心流。"
+        },
+        {
+          "phrase": "rewire your brain",
+          "example": "通过练习，你可以重塑大脑的神经连接。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}

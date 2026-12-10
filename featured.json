@@ -1,69 +1,69 @@
 {
-  "updatedAt": "2026-12-09T08:57:20.815010+00:00",
+  "updatedAt": "2026-12-10T12:26:57.327089+00:00",
   "featured": [
     {
       "title": "The 1-minute secret to forming a new habit",
       "source": "TED",
       "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
       "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "guide": "每年立flag却总是半途而废？这个演讲告诉你如何用“一分钟法则”轻松养成新习惯，告别挫败感。适合在聊自我提升、时间管理或新年计划时引用。",
+      "guide": "这个演讲分享了一个简单到不可能失败的习惯养成法：每天只花一分钟，从微小的行动开始。适合在聊到自我提升、拖延症或新年计划时引用，帮你轻松启动改变。",
       "points": [
         {
+          "phrase": "start strong",
+          "example": "新年伊始，我们总是雄心勃勃地开始，但往往坚持不了多久。"
+        },
+        {
           "phrase": "run out of motivation",
-          "example": "我经常在坚持了一周后就失去动力。"
+          "example": "当动力耗尽时，不要自责，试试把目标缩小到一分钟。"
         },
         {
           "phrase": "creep in",
-          "example": "当计划没有进展时，焦虑感就会悄悄袭来。"
-        },
-        {
-          "phrase": "start strong",
-          "example": "她总是开局很猛，但难以持续。"
+          "example": "挫败感和羞愧感悄悄袭来，让你更不想行动。"
         }
       ]
     },
     {
-      "title": "How to make friends (and keep them)",
+      "title": "How AI agents could change online shopping",
       "source": "TED",
-      "link": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
-      "embed": "https://embed.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them",
-      "guide": "你是否也觉得成年后交朋友越来越难？友谊专家剖析了“友谊衰退”现象，并给出实用建议。适合聊社交、人际关系或孤独感时参考。",
+      "link": "https://www.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
+      "embed": "https://embed.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
+      "guide": "演讲探讨了AI代理如何帮我们对抗电商算法和广告套路，让购物更透明、更自主。适合聊科技对日常生活的影响、消费者权益等话题时参考。",
       "points": [
         {
-          "phrase": "friendship recession",
-          "example": "很多人正在经历友谊衰退，朋友圈越来越小。"
+          "phrase": "trick you into",
+          "example": "很多网站用倒计时和虚假折扣诱导你冲动消费。"
         },
         {
-          "phrase": "at 2am",
-          "example": "当你遇到麻烦时，凌晨两点能打电话给谁？"
+          "phrase": "what if",
+          "example": "如果有一个AI助手帮你过滤掉所有营销套路，会怎样？"
         },
         {
-          "phrase": "keep them",
-          "example": "交朋友容易，但维持友谊需要用心经营。"
+          "phrase": "designed to",
+          "example": "这些推荐算法是专门设计来让你多花钱的。"
         }
       ]
     },
     {
-      "title": "How to rewire your brain — and find your flow",
+      "title": "AI broke cybersecurity — can it fix it?",
       "source": "TED",
-      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "guide": "越是想控制一切，越容易焦虑？神经科学家揭示了一个悖论：放松控制反而能让你进入心流状态。适合聊心理健康、效率提升或应对不确定性时使用。",
+      "link": "https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
+      "embed": "https://embed.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
+      "guide": "网络安全专家Mikko Hypponen讲述了AI如何被用于黑客攻击，以及我们能否用AI来防御。适合聊网络安全、AI风险与机遇等话题，内容生动不枯燥。",
       "points": [
         {
-          "phrase": "grip a little tighter",
-          "example": "当生活变得不确定时，我们往往会抓得更紧。"
+          "phrase": "see something coming",
+          "example": "他早在同行之前就预见到了AI的黑客能力。"
         },
         {
-          "phrase": "find your flow",
-          "example": "当你完全沉浸在一件事中时，你就找到了心流。"
+          "phrase": "break into",
+          "example": "恶意AI代理已经能入侵一些防护薄弱的系统。"
         },
         {
-          "phrase": "rewire your brain",
-          "example": "通过练习，你可以重塑大脑的神经连接。"
+          "phrase": "fix it",
+          "example": "问题是：AI破坏了安全，它也能修复安全吗？"
         }
       ]
     }
   ],
-  "allCount": 20
+  "allCount": 6
 }
