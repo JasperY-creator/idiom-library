@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-10T12:26:57.329746+00:00",
+  "updatedAt": "2026-12-11T13:06:53.047800+00:00",
   "issues": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "count": 3,
       "titles": [
         "The 1-minute secret to forming a new habit",
+        "How AI agents could change online shopping",
+        "AI broke cybersecurity — can it fix it?"
+      ],
+      "slugs": [
+        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+        "tom_gruber_how_ai_agents_could_change_online_shopping",
+        "mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2,
+      "titles": [
         "How to make friends (and keep them)",
         "How to rewire your brain — and find your flow"
       ],
       "slugs": [
-        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
         "sheridan_voysey_how_to_make_friends_and_keep_them",
         "heather_berlin_how_to_rewire_your_brain_and_find_your_flow"
       ]

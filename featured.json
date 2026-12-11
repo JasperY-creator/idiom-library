@@ -1,45 +1,24 @@
 {
-  "updatedAt": "2026-12-10T12:26:57.327089+00:00",
+  "updatedAt": "2026-12-11T13:06:53.045976+00:00",
   "featured": [
-    {
-      "title": "The 1-minute secret to forming a new habit",
-      "source": "TED",
-      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "guide": "这个演讲分享了一个简单到不可能失败的习惯养成法：每天只花一分钟，从微小的行动开始。适合在聊到自我提升、拖延症或新年计划时引用，帮你轻松启动改变。",
-      "points": [
-        {
-          "phrase": "start strong",
-          "example": "新年伊始，我们总是雄心勃勃地开始，但往往坚持不了多久。"
-        },
-        {
-          "phrase": "run out of motivation",
-          "example": "当动力耗尽时，不要自责，试试把目标缩小到一分钟。"
-        },
-        {
-          "phrase": "creep in",
-          "example": "挫败感和羞愧感悄悄袭来，让你更不想行动。"
-        }
-      ]
-    },
     {
       "title": "How AI agents could change online shopping",
       "source": "TED",
       "link": "https://www.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
       "embed": "https://embed.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
-      "guide": "演讲探讨了AI代理如何帮我们对抗电商算法和广告套路，让购物更透明、更自主。适合聊科技对日常生活的影响、消费者权益等话题时参考。",
+      "guide": "这个演讲探讨了AI助手如何改变我们的网购体验，从被算法操纵到拥有一个真正为你着想的购物代理。适合聊科技如何影响日常生活、消费主义、以及个人数据隐私等话题。",
       "points": [
         {
           "phrase": "trick you into",
-          "example": "很多网站用倒计时和虚假折扣诱导你冲动消费。"
+          "example": "有些广告会诱导你点击，从而购买你并不需要的东西。"
         },
         {
-          "phrase": "what if",
-          "example": "如果有一个AI助手帮你过滤掉所有营销套路，会怎样？"
+          "phrase": "have your back",
+          "example": "一个好的AI助手应该像朋友一样，在你购物时为你着想。"
         },
         {
-          "phrase": "designed to",
-          "example": "这些推荐算法是专门设计来让你多花钱的。"
+          "phrase": "cut through the noise",
+          "example": "在信息爆炸的时代，我们需要工具来过滤噪音，找到真正有用的信息。"
         }
       ]
     },
@@ -48,19 +27,40 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
       "embed": "https://embed.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
-      "guide": "网络安全专家Mikko Hypponen讲述了AI如何被用于黑客攻击，以及我们能否用AI来防御。适合聊网络安全、AI风险与机遇等话题，内容生动不枯燥。",
+      "guide": "网络安全专家Mikko Hypponen讲述了AI如何被用于黑客攻击，以及我们如何利用AI来防御。适合聊网络安全、AI的双刃剑效应、以及个人如何保护自己的数字生活。",
       "points": [
         {
           "phrase": "see something coming",
-          "example": "他早在同行之前就预见到了AI的黑客能力。"
+          "example": "他早在多年前就预见到了AI在黑客领域的潜力。"
         },
         {
           "phrase": "break into",
-          "example": "恶意AI代理已经能入侵一些防护薄弱的系统。"
+          "example": "黑客利用AI技术入侵了多个大型数据库。"
         },
         {
-          "phrase": "fix it",
-          "example": "问题是：AI破坏了安全，它也能修复安全吗？"
+          "phrase": "level the playing field",
+          "example": "AI工具可以帮助小型企业拉平与大公司在网络安全上的差距。"
+        }
+      ]
+    },
+    {
+      "title": "Ethereum's cofounder on the future of crypto and AI",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
+      "embed": "https://embed.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
+      "guide": "以太坊联合创始人Vitalik Buterin分享了他对加密货币和AI未来发展的看法，探讨技术如何塑造社会。适合聊区块链、去中心化、以及科技如何影响权力结构等话题。",
+      "points": [
+        {
+          "phrase": "it was never just about",
+          "example": "他创立以太坊的初衷从来不只是为了赚钱。"
+        },
+        {
+          "phrase": "open up",
+          "example": "区块链技术为金融系统带来了新的可能性。"
+        },
+        {
+          "phrase": "in the hands of",
+          "example": "我们希望技术掌握在普通人手中，而不是少数巨头。"
         }
       ]
     }

@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-10T12:26:57.327089+00:00",
+  "featured": [
+    {
+      "title": "The 1-minute secret to forming a new habit",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "这个演讲分享了一个简单到不可能失败的习惯养成法：每天只花一分钟，从微小的行动开始。适合在聊到自我提升、拖延症或新年计划时引用，帮你轻松启动改变。",
+      "points": [
+        {
+          "phrase": "start strong",
+          "example": "新年伊始，我们总是雄心勃勃地开始，但往往坚持不了多久。"
+        },
+        {
+          "phrase": "run out of motivation",
+          "example": "当动力耗尽时，不要自责，试试把目标缩小到一分钟。"
+        },
+        {
+          "phrase": "creep in",
+          "example": "挫败感和羞愧感悄悄袭来，让你更不想行动。"
+        }
+      ]
+    },
+    {
+      "title": "How AI agents could change online shopping",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
+      "embed": "https://embed.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
+      "guide": "演讲探讨了AI代理如何帮我们对抗电商算法和广告套路，让购物更透明、更自主。适合聊科技对日常生活的影响、消费者权益等话题时参考。",
+      "points": [
+        {
+          "phrase": "trick you into",
+          "example": "很多网站用倒计时和虚假折扣诱导你冲动消费。"
+        },
+        {
+          "phrase": "what if",
+          "example": "如果有一个AI助手帮你过滤掉所有营销套路，会怎样？"
+        },
+        {
+          "phrase": "designed to",
+          "example": "这些推荐算法是专门设计来让你多花钱的。"
+        }
+      ]
+    },
+    {
+      "title": "AI broke cybersecurity — can it fix it?",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
+      "embed": "https://embed.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
+      "guide": "网络安全专家Mikko Hypponen讲述了AI如何被用于黑客攻击，以及我们能否用AI来防御。适合聊网络安全、AI风险与机遇等话题，内容生动不枯燥。",
+      "points": [
+        {
+          "phrase": "see something coming",
+          "example": "他早在同行之前就预见到了AI的黑客能力。"
+        },
+        {
+          "phrase": "break into",
+          "example": "恶意AI代理已经能入侵一些防护薄弱的系统。"
+        },
+        {
+          "phrase": "fix it",
+          "example": "问题是：AI破坏了安全，它也能修复安全吗？"
+        }
+      ]
+    }
+  ],
+  "allCount": 6
+}
