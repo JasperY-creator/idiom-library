@@ -1,69 +1,69 @@
 {
-  "updatedAt": "2026-12-11T13:06:53.045976+00:00",
+  "updatedAt": "2026-12-12T13:15:07.435606+00:00",
   "featured": [
     {
-      "title": "How AI agents could change online shopping",
+      "title": "The 1-minute secret to forming a new habit",
       "source": "TED",
-      "link": "https://www.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
-      "embed": "https://embed.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping",
-      "guide": "这个演讲探讨了AI助手如何改变我们的网购体验，从被算法操纵到拥有一个真正为你着想的购物代理。适合聊科技如何影响日常生活、消费主义、以及个人数据隐私等话题。",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "这个演讲介绍了如何用“一分钟法则”轻松养成新习惯，避免目标过大导致的挫败感。适合聊自我提升、时间管理或克服拖延时参考。",
       "points": [
         {
-          "phrase": "trick you into",
-          "example": "有些广告会诱导你点击，从而购买你并不需要的东西。"
+          "phrase": "set a goal",
+          "example": "每年年初我都会设定一个目标，但往往坚持不了几周。"
         },
         {
-          "phrase": "have your back",
-          "example": "一个好的AI助手应该像朋友一样，在你购物时为你着想。"
+          "phrase": "run out of motivation",
+          "example": "当动力耗尽时，试着把任务拆解成更小的步骤。"
         },
         {
-          "phrase": "cut through the noise",
-          "example": "在信息爆炸的时代，我们需要工具来过滤噪音，找到真正有用的信息。"
+          "phrase": "creep in",
+          "example": "如果不好好管理时间，焦虑感就会悄悄蔓延。"
         }
       ]
     },
     {
-      "title": "AI broke cybersecurity — can it fix it?",
+      "title": "How to rewire your brain — and find your flow",
       "source": "TED",
-      "link": "https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
-      "embed": "https://embed.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
-      "guide": "网络安全专家Mikko Hypponen讲述了AI如何被用于黑客攻击，以及我们如何利用AI来防御。适合聊网络安全、AI的双刃剑效应、以及个人如何保护自己的数字生活。",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "神经科学家探讨了为什么越试图控制一切反而越焦虑，以及如何通过调整大脑来进入心流状态。适合聊心理健康、专注力或应对不确定性时参考。",
       "points": [
         {
-          "phrase": "see something coming",
-          "example": "他早在多年前就预见到了AI在黑客领域的潜力。"
+          "phrase": "grip a little tighter",
+          "example": "面对变化时，人们往往会更紧地抓住熟悉的东西不放。"
         },
         {
-          "phrase": "break into",
-          "example": "黑客利用AI技术入侵了多个大型数据库。"
+          "phrase": "find your flow",
+          "example": "当你完全沉浸在一项活动中时，就找到了自己的心流。"
         },
         {
-          "phrase": "level the playing field",
-          "example": "AI工具可以帮助小型企业拉平与大公司在网络安全上的差距。"
+          "phrase": "rewire your brain",
+          "example": "通过持续练习，你可以重塑大脑的神经通路。"
         }
       ]
     },
     {
-      "title": "Ethereum's cofounder on the future of crypto and AI",
+      "title": "How to build your support network",
       "source": "TED",
-      "link": "https://www.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
-      "embed": "https://embed.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
-      "guide": "以太坊联合创始人Vitalik Buterin分享了他对加密货币和AI未来发展的看法，探讨技术如何塑造社会。适合聊区块链、去中心化、以及科技如何影响权力结构等话题。",
+      "link": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
+      "embed": "https://embed.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
+      "guide": "一位经历过战争和公共卫生危机的医生分享如何建立自己的支持网络，在困难时期获得力量。适合聊人际关系、社区互助或心理韧性时参考。",
       "points": [
         {
-          "phrase": "it was never just about",
-          "example": "他创立以太坊的初衷从来不只是为了赚钱。"
+          "phrase": "navigate crises",
+          "example": "好的领导者能在危机中保持冷静并找到出路。"
         },
         {
-          "phrase": "open up",
-          "example": "区块链技术为金融系统带来了新的可能性。"
+          "phrase": "build a support network",
+          "example": "刚到一个新城市时，建立支持网络能帮你更快适应。"
         },
         {
-          "phrase": "in the hands of",
-          "example": "我们希望技术掌握在普通人手中，而不是少数巨头。"
+          "phrase": "guide through",
+          "example": "导师的作用是引导你度过职业生涯中的迷茫期。"
         }
       ]
     }
   ],
-  "allCount": 6
+  "allCount": 20
 }

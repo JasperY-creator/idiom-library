@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-12-11T13:06:53.047800+00:00",
+  "updatedAt": "2026-12-12T13:15:07.437259+00:00",
   "issues": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "count": 3,
       "titles": [
-        "The 1-minute secret to forming a new habit",
         "How AI agents could change online shopping",
-        "AI broke cybersecurity — can it fix it?"
+        "AI broke cybersecurity — can it fix it?",
+        "Ethereum's cofounder on the future of crypto and AI"
       ],
       "slugs": [
-        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
         "tom_gruber_how_ai_agents_could_change_online_shopping",
-        "mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it"
+        "mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
+        "vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "count": 1,
+      "titles": [
+        "The 1-minute secret to forming a new habit"
+      ],
+      "slugs": [
+        "christine_carter_the_1_minute_secret_to_forming_a_new_habit"
       ]
     },
     {
