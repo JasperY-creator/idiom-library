@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-12T13:15:07.437259+00:00",
+  "updatedAt": "2026-12-13T11:06:48.304785+00:00",
   "issues": [
+    {
+      "date": "2026-12-12",
+      "count": 3,
+      "titles": [
+        "The 1-minute secret to forming a new habit",
+        "How to rewire your brain — and find your flow",
+        "How to build your support network"
+      ],
+      "slugs": [
+        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+        "raj_panjabi_how_to_build_your_support_network"
+      ]
+    },
     {
       "date": "2026-12-11",
       "count": 3,
@@ -16,25 +30,13 @@
       ]
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "count": 1,
       "titles": [
-        "The 1-minute secret to forming a new habit"
+        "How to make friends (and keep them)"
       ],
       "slugs": [
-        "christine_carter_the_1_minute_secret_to_forming_a_new_habit"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "count": 2,
-      "titles": [
-        "How to make friends (and keep them)",
-        "How to rewire your brain — and find your flow"
-      ],
-      "slugs": [
-        "sheridan_voysey_how_to_make_friends_and_keep_them",
-        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow"
+        "sheridan_voysey_how_to_make_friends_and_keep_them"
       ]
     },
     {
@@ -49,14 +51,12 @@
     },
     {
       "date": "2026-12-06",
-      "count": 3,
+      "count": 2,
       "titles": [
-        "How to build your support network",
         "A comedian's plan to break out of the algorithm",
         "The clean energy juggernaut you didn’t know about"
       ],
       "slugs": [
-        "raj_panjabi_how_to_build_your_support_network",
         "george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm",
         "barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about"
       ]

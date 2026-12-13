@@ -1,24 +1,45 @@
 {
-  "updatedAt": "2026-12-12T13:15:07.435606+00:00",
+  "updatedAt": "2026-12-13T11:06:48.303506+00:00",
   "featured": [
+    {
+      "title": "Want someone to change? Ask this question",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "为什么我们很难说服别人改变？领导力专家 Philip Jameson 分享了一个简单却有力的问题，能帮你打开对方的心扉，让改变自然发生。适合聊职场沟通、人际关系或说服技巧时参考。",
+      "points": [
+        {
+          "phrase": "meet with resistance",
+          "example": "每次提出新想法，总会遇到阻力。"
+        },
+        {
+          "phrase": "pitch an idea",
+          "example": "他擅长向客户推销创意。"
+        },
+        {
+          "phrase": "open the door to change",
+          "example": "一个真诚的问题能为改变打开大门。"
+        }
+      ]
+    },
     {
       "title": "The 1-minute secret to forming a new habit",
       "source": "TED",
       "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
       "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "guide": "这个演讲介绍了如何用“一分钟法则”轻松养成新习惯，避免目标过大导致的挫败感。适合聊自我提升、时间管理或克服拖延时参考。",
+      "guide": "新年决心总是坚持不下去？Christine Carter 分享了一个一分钟小技巧，让你轻松养成新习惯，不再被挫败感困扰。适合聊自我提升、习惯养成或时间管理时参考。",
       "points": [
         {
-          "phrase": "set a goal",
-          "example": "每年年初我都会设定一个目标，但往往坚持不了几周。"
-        },
-        {
           "phrase": "run out of motivation",
-          "example": "当动力耗尽时，试着把任务拆解成更小的步骤。"
+          "example": "刚开始动力十足，但很快就耗尽了。"
         },
         {
           "phrase": "creep in",
-          "example": "如果不好好管理时间，焦虑感就会悄悄蔓延。"
+          "example": "挫败感悄悄蔓延。"
+        },
+        {
+          "phrase": "set a goal",
+          "example": "设定一个切实可行的小目标。"
         }
       ]
     },
@@ -27,40 +48,19 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
       "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "guide": "神经科学家探讨了为什么越试图控制一切反而越焦虑，以及如何通过调整大脑来进入心流状态。适合聊心理健康、专注力或应对不确定性时参考。",
+      "guide": "面对不确定性，你是否总想牢牢抓住一切？神经科学家 Heather Berlin 探讨了一个有趣的悖论：越是想控制一切，反而越容易失控。她教你如何重塑大脑，找到心流状态。适合聊心理健康、大脑科学或压力管理时参考。",
       "points": [
         {
-          "phrase": "grip a little tighter",
-          "example": "面对变化时，人们往往会更紧地抓住熟悉的东西不放。"
+          "phrase": "grip tighter",
+          "example": "当事情不确定时，人们往往会抓得更紧。"
         },
         {
           "phrase": "find your flow",
-          "example": "当你完全沉浸在一项活动中时，就找到了自己的心流。"
+          "example": "找到心流状态，工作会更高效。"
         },
         {
           "phrase": "rewire your brain",
-          "example": "通过持续练习，你可以重塑大脑的神经通路。"
-        }
-      ]
-    },
-    {
-      "title": "How to build your support network",
-      "source": "TED",
-      "link": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
-      "embed": "https://embed.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
-      "guide": "一位经历过战争和公共卫生危机的医生分享如何建立自己的支持网络，在困难时期获得力量。适合聊人际关系、社区互助或心理韧性时参考。",
-      "points": [
-        {
-          "phrase": "navigate crises",
-          "example": "好的领导者能在危机中保持冷静并找到出路。"
-        },
-        {
-          "phrase": "build a support network",
-          "example": "刚到一个新城市时，建立支持网络能帮你更快适应。"
-        },
-        {
-          "phrase": "guide through",
-          "example": "导师的作用是引导你度过职业生涯中的迷茫期。"
+          "example": "通过练习，你可以重塑大脑的神经通路。"
         }
       ]
     }
