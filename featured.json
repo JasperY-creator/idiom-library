@@ -1,45 +1,24 @@
 {
-  "updatedAt": "2026-12-13T11:06:48.303506+00:00",
+  "updatedAt": "2026-12-14T11:53:59.550157+00:00",
   "featured": [
-    {
-      "title": "Want someone to change? Ask this question",
-      "source": "TED",
-      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
-      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
-      "guide": "为什么我们很难说服别人改变？领导力专家 Philip Jameson 分享了一个简单却有力的问题，能帮你打开对方的心扉，让改变自然发生。适合聊职场沟通、人际关系或说服技巧时参考。",
-      "points": [
-        {
-          "phrase": "meet with resistance",
-          "example": "每次提出新想法，总会遇到阻力。"
-        },
-        {
-          "phrase": "pitch an idea",
-          "example": "他擅长向客户推销创意。"
-        },
-        {
-          "phrase": "open the door to change",
-          "example": "一个真诚的问题能为改变打开大门。"
-        }
-      ]
-    },
     {
       "title": "The 1-minute secret to forming a new habit",
       "source": "TED",
       "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
       "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "guide": "新年决心总是坚持不下去？Christine Carter 分享了一个一分钟小技巧，让你轻松养成新习惯，不再被挫败感困扰。适合聊自我提升、习惯养成或时间管理时参考。",
+      "guide": "演讲者分享了一个简单到不可能失败的习惯养成法：每天只花一分钟做你想养成的习惯。适合聊自我提升、拖延症或新年计划时引用，轻松又有启发。",
       "points": [
         {
+          "phrase": "start strong",
+          "example": "很多人新年决心开始时信心满满，但很快就坚持不下去了。"
+        },
+        {
           "phrase": "run out of motivation",
-          "example": "刚开始动力十足，但很快就耗尽了。"
+          "example": "当动力耗尽时，不要责备自己，而是把目标缩小到一分钟。"
         },
         {
           "phrase": "creep in",
-          "example": "挫败感悄悄蔓延。"
-        },
-        {
-          "phrase": "set a goal",
-          "example": "设定一个切实可行的小目标。"
+          "example": "挫败感和羞愧感会悄悄袭来，让你想要放弃。"
         }
       ]
     },
@@ -48,19 +27,40 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
       "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "guide": "面对不确定性，你是否总想牢牢抓住一切？神经科学家 Heather Berlin 探讨了一个有趣的悖论：越是想控制一切，反而越容易失控。她教你如何重塑大脑，找到心流状态。适合聊心理健康、大脑科学或压力管理时参考。",
+      "guide": "神经科学家探讨了一个有趣的悖论：你越想控制一切，反而越难进入心流状态。适合聊压力管理、专注力或大脑可塑性时参考，既有科学又接地气。",
       "points": [
         {
-          "phrase": "grip tighter",
-          "example": "当事情不确定时，人们往往会抓得更紧。"
-        },
-        {
-          "phrase": "find your flow",
-          "example": "找到心流状态，工作会更高效。"
+          "phrase": "grip a little tighter",
+          "example": "当生活充满不确定性时，人们往往会本能地想要抓紧控制权。"
         },
         {
           "phrase": "rewire your brain",
-          "example": "通过练习，你可以重塑大脑的神经通路。"
+          "example": "通过练习正念，你可以重新连接大脑的神经通路。"
+        },
+        {
+          "phrase": "find your flow",
+          "example": "当你完全沉浸在喜欢的活动中时，就更容易找到心流。"
+        }
+      ]
+    },
+    {
+      "title": "Want someone to change? Ask this question",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "领导力专家分享了一个简单却有力的提问，能帮助你在工作中说服别人接受好主意。适合聊沟通技巧、说服力或人际关系时使用，实用性强。",
+      "points": [
+        {
+          "phrase": "pitch an idea",
+          "example": "他在会上向老板推销自己的新想法，但对方似乎并不买账。"
+        },
+        {
+          "phrase": "be met with resistance",
+          "example": "即使你的建议很聪明，也可能会遇到阻力。"
+        },
+        {
+          "phrase": "ask this question",
+          "example": "与其直接说服对方，不如先问这个关键问题来打开对话。"
         }
       ]
     }

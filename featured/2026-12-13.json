@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-13T11:06:48.303506+00:00",
+  "featured": [
+    {
+      "title": "Want someone to change? Ask this question",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "为什么我们很难说服别人改变？领导力专家 Philip Jameson 分享了一个简单却有力的问题，能帮你打开对方的心扉，让改变自然发生。适合聊职场沟通、人际关系或说服技巧时参考。",
+      "points": [
+        {
+          "phrase": "meet with resistance",
+          "example": "每次提出新想法，总会遇到阻力。"
+        },
+        {
+          "phrase": "pitch an idea",
+          "example": "他擅长向客户推销创意。"
+        },
+        {
+          "phrase": "open the door to change",
+          "example": "一个真诚的问题能为改变打开大门。"
+        }
+      ]
+    },
+    {
+      "title": "The 1-minute secret to forming a new habit",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "新年决心总是坚持不下去？Christine Carter 分享了一个一分钟小技巧，让你轻松养成新习惯，不再被挫败感困扰。适合聊自我提升、习惯养成或时间管理时参考。",
+      "points": [
+        {
+          "phrase": "run out of motivation",
+          "example": "刚开始动力十足，但很快就耗尽了。"
+        },
+        {
+          "phrase": "creep in",
+          "example": "挫败感悄悄蔓延。"
+        },
+        {
+          "phrase": "set a goal",
+          "example": "设定一个切实可行的小目标。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "面对不确定性，你是否总想牢牢抓住一切？神经科学家 Heather Berlin 探讨了一个有趣的悖论：越是想控制一切，反而越容易失控。她教你如何重塑大脑，找到心流状态。适合聊心理健康、大脑科学或压力管理时参考。",
+      "points": [
+        {
+          "phrase": "grip tighter",
+          "example": "当事情不确定时，人们往往会抓得更紧。"
+        },
+        {
+          "phrase": "find your flow",
+          "example": "找到心流状态，工作会更高效。"
+        },
+        {
+          "phrase": "rewire your brain",
+          "example": "通过练习，你可以重塑大脑的神经通路。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}
