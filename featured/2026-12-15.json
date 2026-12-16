@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-15T17:53:42.889023+00:00",
+  "featured": [
+    {
+      "title": "Want someone to change? Ask this question | Philip Jameson",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "为什么我们很难说服别人改变？领导力专家 Philip Jameson 分享了一个简单却有力的问题，帮你打开对方的心扉，让沟通更有效。适合在聊人际关系、职场沟通或说服技巧时参考。",
+      "points": [
+        {
+          "phrase": "pitch an idea",
+          "example": "他在会议上提出了一个很棒的想法，但没人回应。"
+        },
+        {
+          "phrase": "meet with resistance",
+          "example": "当你试图改变别人的习惯时，常常会遇到阻力。"
+        },
+        {
+          "phrase": "buy-in",
+          "example": "要让团队接受新方案，你需要先获得他们的认同。"
+        }
+      ]
+    },
+    {
+      "title": "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "新年决心总是坚持不了？Christine Carter 揭示了一个一分钟就能启动新习惯的秘诀，让你不再靠意志力硬撑。适合聊自我提升、习惯养成或克服拖延时引用。",
+      "points": [
+        {
+          "phrase": "run out of motivation",
+          "example": "刚开始健身时热情高涨，但很快就动力不足了。"
+        },
+        {
+          "phrase": "creep in",
+          "example": "挫败感悄悄袭来，让你想放弃。"
+        },
+        {
+          "phrase": "set a goal",
+          "example": "设定一个具体的目标，比如每天读一页书。"
+        }
+      ]
+    },
+    {
+      "title": "How to rewire your brain — and find your flow | Heather Berlin",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
+      "guide": "生活充满不确定性时，你是否会抓得更紧？神经科学家 Heather Berlin 探讨了一个有趣的悖论：越是想控制一切，反而越难进入心流状态。适合聊压力管理、专注力或大脑可塑性时参考。",
+      "points": [
+        {
+          "phrase": "grip a little tighter",
+          "example": "当事情失控时，人们往往会抓得更紧，反而更焦虑。"
+        },
+        {
+          "phrase": "find your flow",
+          "example": "当你完全沉浸在一项活动中时，你就找到了心流。"
+        },
+        {
+          "phrase": "rewire your brain",
+          "example": "通过练习正念，你可以重塑大脑的神经连接。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}

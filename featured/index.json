@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-15T17:53:42.892044+00:00",
+  "updatedAt": "2026-12-16T10:45:53.119635+00:00",
   "issues": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "count": 3,
       "titles": [
-        "The 1-minute secret to forming a new habit",
-        "How to rewire your brain — and find your flow",
-        "Want someone to change? Ask this question"
+        "Want someone to change? Ask this question | Philip Jameson",
+        "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
+        "How to rewire your brain — and find your flow | Heather Berlin"
       ],
       "slugs": [
+        "philip_jameson_want_someone_to_change_ask_this_question",
         "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-        "philip_jameson_want_someone_to_change_ask_this_question"
+        "heather_berlin_how_to_rewire_your_brain_and_find_your_flow"
       ]
     },
     {

@@ -1,66 +1,66 @@
 {
-  "updatedAt": "2026-12-15T17:53:42.889023+00:00",
+  "updatedAt": "2026-12-16T10:45:53.117998+00:00",
   "featured": [
     {
-      "title": "Want someone to change? Ask this question | Philip Jameson",
+      "title": "Want someone to change? Ask this question",
       "source": "TED",
       "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
       "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
-      "guide": "为什么我们很难说服别人改变？领导力专家 Philip Jameson 分享了一个简单却有力的问题，帮你打开对方的心扉，让沟通更有效。适合在聊人际关系、职场沟通或说服技巧时参考。",
+      "guide": "为什么我们很难说服别人改变？领导力专家 Philip Jameson 分享了一个简单却有力的问题，能帮你打破僵局，让对方主动接受新想法。适合聊沟通技巧、职场影响力或人际关系时引用。",
       "points": [
         {
           "phrase": "pitch an idea",
-          "example": "他在会议上提出了一个很棒的想法，但没人回应。"
+          "example": "他在会议上 pitch 了一个新想法，但没人回应。"
         },
         {
-          "phrase": "meet with resistance",
-          "example": "当你试图改变别人的习惯时，常常会遇到阻力。"
+          "phrase": "meet resistance",
+          "example": "当你试图改变别人时，常常会遇到阻力。"
         },
         {
           "phrase": "buy-in",
-          "example": "要让团队接受新方案，你需要先获得他们的认同。"
+          "example": "要推动改变，你需要先获得团队的 buy-in。"
         }
       ]
     },
     {
-      "title": "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
+      "title": "The 1-minute secret to forming a new habit",
       "source": "TED",
       "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
       "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "guide": "新年决心总是坚持不了？Christine Carter 揭示了一个一分钟就能启动新习惯的秘诀，让你不再靠意志力硬撑。适合聊自我提升、习惯养成或克服拖延时引用。",
+      "guide": "新年决心总是坚持不了？Christine Carter 分享了一个一分钟就能开始的习惯养成法，帮你绕过动力不足和挫败感。适合聊自我提升、时间管理或目标设定时使用。",
       "points": [
         {
+          "phrase": "set a goal",
+          "example": "每年年初，很多人都会 set a goal，但很快就放弃了。"
+        },
+        {
           "phrase": "run out of motivation",
-          "example": "刚开始健身时热情高涨，但很快就动力不足了。"
+          "example": "过了几天，新鲜感没了，你就 run out of motivation。"
         },
         {
           "phrase": "creep in",
-          "example": "挫败感悄悄袭来，让你想放弃。"
-        },
-        {
-          "phrase": "set a goal",
-          "example": "设定一个具体的目标，比如每天读一页书。"
+          "example": "当进展不顺时，挫败感就会 creep in。"
         }
       ]
     },
     {
-      "title": "How to rewire your brain — and find your flow | Heather Berlin",
+      "title": "How to rewire your brain — and find your flow",
       "source": "TED",
       "link": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
       "embed": "https://embed.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow",
-      "guide": "生活充满不确定性时，你是否会抓得更紧？神经科学家 Heather Berlin 探讨了一个有趣的悖论：越是想控制一切，反而越难进入心流状态。适合聊压力管理、专注力或大脑可塑性时参考。",
+      "guide": "生活充满不确定性时，你是抓得更紧还是学会放手？神经科学家 Heather Berlin 探讨了一个悖论：越想控制一切，反而越难进入心流状态。适合聊压力管理、专注力或情绪调节时参考。",
       "points": [
         {
-          "phrase": "grip a little tighter",
-          "example": "当事情失控时，人们往往会抓得更紧，反而更焦虑。"
+          "phrase": "grip tighter",
+          "example": "当事情失控时，我们往往会 grip tighter，结果更焦虑。"
         },
         {
           "phrase": "find your flow",
-          "example": "当你完全沉浸在一项活动中时，你就找到了心流。"
+          "example": "当你完全投入一件事时，你就能 find your flow。"
         },
         {
           "phrase": "rewire your brain",
-          "example": "通过练习正念，你可以重塑大脑的神经连接。"
+          "example": "通过练习，你可以 rewire your brain，改变旧有的思维模式。"
         }
       ]
     }
