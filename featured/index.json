@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T10:45:53.119635+00:00",
+  "updatedAt": "2026-12-17T04:11:41.801489+00:00",
   "issues": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "count": 3,
       "titles": [
-        "Want someone to change? Ask this question | Philip Jameson",
-        "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
-        "How to rewire your brain — and find your flow | Heather Berlin"
+        "Want someone to change? Ask this question",
+        "The 1-minute secret to forming a new habit",
+        "How to rewire your brain — and find your flow"
       ],
       "slugs": [
         "philip_jameson_want_someone_to_change_ask_this_question",
