@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-17T04:11:41.798493+00:00",
+  "featured": [
+    {
+      "title": "What we can learn from parents with disabilities",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/marjorie_aunos_what_we_can_learn_from_parents_with_disabilities",
+      "embed": "https://embed.ted.com/talks/marjorie_aunos_what_we_can_learn_from_parents_with_disabilities",
+      "guide": "一位残疾母亲分享了她养育孩子的真实经历，挑战了社会对“完美父母”的刻板印象。演讲幽默又感人，适合聊家庭、育儿、社会包容等话题时引用。",
+      "points": [
+        {
+          "phrase": "turn to ... for advice",
+          "example": "很多新手父母会向育儿书和博客寻求建议。"
+        },
+        {
+          "phrase": "every expert seems to say something different",
+          "example": "关于如何教育孩子，每个专家似乎都说法不一。"
+        },
+        {
+          "phrase": "challenge the stereotype",
+          "example": "她的故事挑战了人们对残疾人的刻板印象。"
+        }
+      ]
+    },
+    {
+      "title": "Embryo screening is advancing fast. Where's the line?",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/noor_siddiqui_embryo_screening_is_advancing_fast_where_s_the_line",
+      "embed": "https://embed.ted.com/talks/noor_siddiqui_embryo_screening_is_advancing_fast_where_s_the_line",
+      "guide": "演讲者介绍了胚胎筛查技术的最新进展，并探讨了父母在怀孕前就能了解未来宝宝健康状况的可能性。内容涉及科技伦理，适合聊科技与生活、未来医疗等话题。",
+      "points": [
+        {
+          "phrase": "advances in ... are making it possible",
+          "example": "生殖技术的进步使得在怀孕前了解宝宝健康成为可能。"
+        },
+        {
+          "phrase": "where's the line?",
+          "example": "当科技越来越强大时，我们该在哪里划清界限？"
+        },
+        {
+          "phrase": "know more about",
+          "example": "父母希望更多地了解未来宝宝的健康信息。"
+        }
+      ]
+    },
+    {
+      "title": "Clean energy got 99% cheaper. Why aren’t we using it more?",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/tom_steyer_amy_harder_clean_energy_got_99_cheaper_why_aren_t_we_using_it_more",
+      "embed": "https://embed.ted.com/talks/tom_steyer_amy_harder_clean_energy_got_99_cheaper_why_aren_t_we_using_it_more",
+      "guide": "两位演讲者讨论了为什么清洁能源价格大幅下降，但使用率却没有同步提升，并分析了背后的政策和市场原因。适合聊环保、能源、经济等话题时参考。",
+      "points": [
+        {
+          "phrase": "undercut fossil fuels on price",
+          "example": "太阳能和风能的价格已经低于化石燃料。"
+        },
+        {
+          "phrase": "race to build",
+          "example": "美国正争先恐后地建造天然气发电厂。"
+        },
+        {
+          "phrase": "why aren't we using it more?",
+          "example": "既然清洁能源这么便宜，为什么我们不多用一些呢？"
+        }
+      ]
+    }
+  ],
+  "allCount": 6
+}

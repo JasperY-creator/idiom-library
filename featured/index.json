@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-17T04:11:41.801489+00:00",
+  "updatedAt": "2026-12-18T03:32:04.143418+00:00",
   "issues": [
+    {
+      "date": "2026-12-17",
+      "count": 3,
+      "titles": [
+        "What we can learn from parents with disabilities",
+        "Embryo screening is advancing fast. Where's the line?",
+        "Clean energy got 99% cheaper. Why aren’t we using it more?"
+      ],
+      "slugs": [
+        "marjorie_aunos_what_we_can_learn_from_parents_with_disabilities",
+        "noor_siddiqui_embryo_screening_is_advancing_fast_where_s_the_line",
+        "tom_steyer_amy_harder_clean_energy_got_99_cheaper_why_aren_t_we_using_it_more"
+      ]
+    },
     {
       "date": "2026-12-16",
       "count": 3,
