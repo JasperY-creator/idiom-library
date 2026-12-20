@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T03:27:54.017732+00:00",
+  "updatedAt": "2026-12-20T03:08:37.373708+00:00",
   "issues": [
+    {
+      "date": "2026-12-19",
+      "count": 3,
+      "titles": [
+        "Want someone to change? Ask this question",
+        "The 1-minute secret to forming a new habit",
+        "How to build your support network"
+      ],
+      "slugs": [
+        "philip_jameson_want_someone_to_change_ask_this_question",
+        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+        "raj_panjabi_how_to_build_your_support_network"
+      ]
+    },
     {
       "date": "2026-12-18",
       "count": 3,
@@ -27,26 +41,12 @@
     },
     {
       "date": "2026-12-16",
-      "count": 3,
+      "count": 1,
       "titles": [
-        "Want someone to change? Ask this question",
-        "The 1-minute secret to forming a new habit",
         "How to rewire your brain — and find your flow"
       ],
       "slugs": [
-        "philip_jameson_want_someone_to_change_ask_this_question",
-        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
         "heather_berlin_how_to_rewire_your_brain_and_find_your_flow"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "count": 1,
-      "titles": [
-        "How to build your support network"
-      ],
-      "slugs": [
-        "raj_panjabi_how_to_build_your_support_network"
       ]
     },
     {

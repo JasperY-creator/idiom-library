@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-19T03:27:54.015371+00:00",
+  "updatedAt": "2026-12-20T03:08:37.372080+00:00",
   "featured": [
-    {
-      "title": "Want someone to change? Ask this question",
-      "source": "TED",
-      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
-      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
-      "guide": "为什么我们很难说服别人改变？领导力专家 Philip Jameson 分享了一个简单却有力的问题，帮你打开对方的心门。适合聊沟通技巧、职场影响力或人际关系时参考。",
-      "points": [
-        {
-          "phrase": "pitch an idea",
-          "example": "他在会上 pitch 了一个新想法，但没人响应。"
-        },
-        {
-          "phrase": "meet with resistance",
-          "example": "当你试图改变别人的习惯时，常常会 meet with resistance。"
-        },
-        {
-          "phrase": "buy-in",
-          "example": "想要团队支持，先要获得他们的 buy-in。"
-        }
-      ]
-    },
     {
       "title": "The 1-minute secret to forming a new habit",
       "source": "TED",
       "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
       "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "guide": "新年决心总是坚持不了？Christine Carter 揭示了一个一分钟就能启动新习惯的秘诀，让你不再靠意志力硬撑。适合聊自我提升、时间管理或克服拖延时引用。",
+      "guide": "这个演讲分享了一个超简单的习惯养成法：每天只花一分钟做你想养成的习惯，比如做一个俯卧撑或写一句话。它特别适合聊自我提升、克服拖延症的时候引用，告诉你微小的行动如何带来巨大的改变。",
       "points": [
         {
-          "phrase": "run out of motivation",
-          "example": "刚开始干劲十足，但很快就 run out of motivation。"
+          "phrase": "go strong",
+          "example": "新年计划开始时总是干劲十足，但很快就坚持不下去了。"
+        },
+        {
+          "phrase": "run out",
+          "example": "我们的动力总会耗尽，这时候就需要靠习惯来支撑。"
         },
         {
           "phrase": "creep in",
-          "example": "挫败感悄悄 creep in，让你想放弃。"
+          "example": "挫败感和羞愧感会悄悄袭来，让你想要放弃。"
+        }
+      ]
+    },
+    {
+      "title": "Want someone to change? Ask this question",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "领导力专家分享了一个简单却有力的问题，能帮你更有效地推动别人改变。适合聊沟通技巧、职场协作或人际关系时参考，教你如何用提问代替说服。",
+      "points": [
+        {
+          "phrase": "pitch an idea",
+          "example": "他在会上提出了一个很棒的想法，但大家似乎并不买账。"
         },
         {
-          "phrase": "set a goal",
-          "example": "与其 set a goal 太大，不如从一分钟的小事做起。"
+          "phrase": "be met with",
+          "example": "她的建议遭到了同事们的冷遇。"
+        },
+        {
+          "phrase": "smart idea",
+          "example": "有时候聪明的主意也需要合适的表达方式才能被接受。"
         }
       ]
     },
@@ -48,19 +48,19 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
       "embed": "https://embed.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
-      "guide": "医生 Raj Panjabi 从逃离内战到应对公共卫生危机，他分享了如何建立自己的支持网络，在困难时刻获得力量。适合聊人际关系、心理健康或应对压力时参考。",
+      "guide": "一位经历过内战和公共卫生危机的医生，分享了如何建立自己的支持网络来应对生活中的挑战。适合聊人际关系、心理韧性或团队合作时引用，强调互相支持的重要性。",
       "points": [
         {
           "phrase": "navigate crises",
-          "example": "他从小就知道如何 navigate crises，这让他后来能帮助更多人。"
+          "example": "她凭借丰富的经验，成功带领团队度过了多次危机。"
         },
         {
           "phrase": "flee civil war",
-          "example": "很多家庭被迫 flee civil war，失去家园。"
+          "example": "他小时候为了躲避内战，不得不逃离家乡。"
         },
         {
           "phrase": "support network",
-          "example": "建立一个可靠的 support network 对心理健康很重要。"
+          "example": "建立一个可靠的支持网络，能让你在困难时不再孤单。"
         }
       ]
     }
