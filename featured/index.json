@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T03:08:37.373708+00:00",
+  "updatedAt": "2026-12-21T03:30:38.927757+00:00",
   "issues": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "count": 3,
       "titles": [
-        "Want someone to change? Ask this question",
         "The 1-minute secret to forming a new habit",
+        "Want someone to change? Ask this question",
         "How to build your support network"
       ],
       "slugs": [
-        "philip_jameson_want_someone_to_change_ask_this_question",
         "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+        "philip_jameson_want_someone_to_change_ask_this_question",
         "raj_panjabi_how_to_build_your_support_network"
       ]
     },
