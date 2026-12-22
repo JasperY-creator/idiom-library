@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-12-21T03:30:38.927757+00:00",
+  "updatedAt": "2026-12-22T05:04:39.268735+00:00",
   "issues": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "count": 3,
       "titles": [
+        "The science behind dramatically better conversations",
         "The 1-minute secret to forming a new habit",
-        "Want someone to change? Ask this question",
         "How to build your support network"
       ],
       "slugs": [
+        "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
         "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-        "philip_jameson_want_someone_to_change_ask_this_question",
         "raj_panjabi_how_to_build_your_support_network"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "titles": [
+        "Want someone to change? Ask this question"
+      ],
+      "slugs": [
+        "philip_jameson_want_someone_to_change_ask_this_question"
       ]
     },
     {

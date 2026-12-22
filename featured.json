@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-21T03:30:38.924503+00:00",
+  "updatedAt": "2026-12-22T05:04:39.267001+00:00",
   "featured": [
     {
       "title": "The science behind dramatically better conversations",
       "source": "TED",
       "link": "https://www.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
       "embed": "https://embed.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
-      "guide": "记者兼作家 Charles Duhigg 揭示了深度连接他人的关键不在于说了多少，而在于问对问题。这个演讲适合在聊人际关系、沟通技巧或职场社交时参考，帮你理解如何通过提问建立真正的对话。",
+      "guide": "记者兼作家 Charles Duhigg 揭示了深度连接他人的关键不在于说，而在于问对问题。这个演讲适合在聊沟通技巧、人际关系或职场交流时参考，帮你理解如何通过提问建立真正的对话。",
       "points": [
         {
           "phrase": "ask the right kinds of questions",
-          "example": "想要深入了解一个人，关键在于问对问题，而不是一直自己说。"
+          "example": "如果你想了解一个人，就要学会问对类型的问题。"
         },
         {
           "phrase": "deeply connect with others",
-          "example": "她擅长通过真诚的倾听和回应与他人建立深度连接。"
+          "example": "真诚的倾听能让你与他人建立深度的连接。"
         },
         {
-          "phrase": "dramatically better",
-          "example": "仅仅改变提问方式，就能让你的沟通效果显著提升。"
+          "phrase": "more than just talking",
+          "example": "好的沟通不仅仅是说话，更是倾听和理解。"
         }
       ]
     },
@@ -27,40 +27,40 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
       "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
-      "guide": "Christine Carter 分享了一个简单到不可能失败的习惯养成法：从一分钟开始。这个演讲特别适合在新年立志、培养新习惯或克服拖延时观看，告诉你如何用微小的行动绕过动力不足的陷阱。",
+      "guide": "Christine Carter 分享了一个简单到不可思议的方法，帮助你在动力耗尽时也能坚持新习惯。这个演讲适合在聊自我提升、时间管理或克服拖延时参考，让你明白微小的开始如何带来持久的改变。",
       "points": [
         {
-          "phrase": "forming a new habit",
-          "example": "养成一个新习惯的关键是让起步变得极其简单。"
+          "phrase": "set a goal",
+          "example": "每年年初，很多人都会设定一个新的目标。"
         },
         {
           "phrase": "motivation runs out",
-          "example": "很多人开始时会很积极，但动力总会耗尽，所以需要建立系统。"
+          "example": "当动力耗尽时，习惯的力量就显得尤为重要。"
         },
         {
-          "phrase": "start strong",
-          "example": "她建议不要一开始就用力过猛，而是先从小目标开始。"
+          "phrase": "form a new habit",
+          "example": "每天坚持一分钟，就能逐渐养成一个新习惯。"
         }
       ]
     },
     {
-      "title": "How to build your support network",
+      "title": "Want someone to change? Ask this question",
       "source": "TED",
-      "link": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
-      "embed": "https://embed.ted.com/talks/raj_panjabi_how_to_build_your_support_network",
-      "guide": "医生 Raj Panjabi 结合自己逃离内战和应对公共卫生危机的经历，分享了如何建立支持网络来渡过难关。这个演讲适合在聊人际关系、心理韧性或团队合作时参考，让你明白没有人应该独自面对困境。",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "领导力专家 Philip Jameson 探讨了为什么让别人改变如此困难，并给出了一个关键问题来打破僵局。这个演讲适合在聊影响力、团队合作或说服技巧时参考，帮你理解如何用提问激发他人的内在动力。",
       "points": [
         {
-          "phrase": "build your support network",
-          "example": "在遇到困难时，主动建立自己的支持网络非常重要。"
+          "phrase": "pitch smart ideas",
+          "example": "在会议上，他总能提出聪明的想法来推动项目。"
         },
         {
-          "phrase": "navigate crises",
-          "example": "他从小就知道如何在危机中生存并找到出路。"
+          "phrase": "be met with resistance",
+          "example": "好的建议有时也会遭遇阻力，需要耐心沟通。"
         },
         {
-          "phrase": "fled civil war",
-          "example": "很多难民为了逃离内战不得不离开自己的家园。"
+          "phrase": "ask this question",
+          "example": "想要改变别人的想法，不妨先问这个问题。"
         }
       ]
     }
