@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-23T04:20:59.460359+00:00",
+  "featured": [
+    {
+      "title": "The science behind dramatically better conversations",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "embed": "https://embed.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "guide": "演讲者结合研究和实例，分享了如何通过问对问题来建立更深层次的人际连接。适合在聊沟通技巧、人际关系或职场交流时参考。",
+      "points": [
+        {
+          "phrase": "ask the right kinds of questions",
+          "example": "想要深入了解一个人，关键是学会问对问题。"
+        },
+        {
+          "phrase": "deeply connect with others",
+          "example": "真诚的倾听能帮助我们与他人建立深度的连接。"
+        },
+        {
+          "phrase": "more than just talking",
+          "example": "良好的沟通不仅仅是说话，更是用心聆听。"
+        }
+      ]
+    },
+    {
+      "title": "The 1-minute secret to forming a new habit",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "演讲者揭示了一个简单到不可思议的习惯养成法：从一分钟的小行动开始。适合在聊自我提升、目标管理或克服拖延时分享。",
+      "points": [
+        {
+          "phrase": "forming a new habit",
+          "example": "养成一个新习惯的关键是让它变得简单易行。"
+        },
+        {
+          "phrase": "motivation runs out",
+          "example": "当动力耗尽时，依靠微小的行动才能坚持下去。"
+        },
+        {
+          "phrase": "start strong",
+          "example": "很多人一开始干劲十足，但很快就放弃了。"
+        }
+      ]
+    },
+    {
+      "title": "Want someone to change? Ask this question",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "领导力专家分享了一个巧妙的问题，能帮助你说服他人接受改变，而不是强行推销。适合在聊影响力、说服技巧或团队合作时引用。",
+      "points": [
+        {
+          "phrase": "pitch smart ideas",
+          "example": "在职场上，提出好主意往往比想象中更难被接受。"
+        },
+        {
+          "phrase": "met with resistance",
+          "example": "如果方式不对，再好的建议也可能遭遇阻力。"
+        },
+        {
+          "phrase": "ask this question",
+          "example": "与其直接给建议，不如先问一个能引发思考的问题。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}
