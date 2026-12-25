@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-24T04:28:30.669506+00:00",
+  "updatedAt": "2026-12-25T04:07:19.538613+00:00",
   "issues": [
+    {
+      "date": "2026-12-24",
+      "count": 3,
+      "titles": [
+        "4 relationship traps that lead to burnout",
+        "My $60 million science experiment",
+        "The 4-billion-year history of sound on Earth"
+      ],
+      "slugs": [
+        "eric_quintane_4_relationship_traps_that_lead_to_burnout",
+        "mark_rober_my_60_million_science_experiment",
+        "david_george_haskell_matthew_mikkelsen_the_4_billion_year_history_of_sound_on_earth"
+      ]
+    },
     {
       "date": "2026-12-23",
       "count": 3,

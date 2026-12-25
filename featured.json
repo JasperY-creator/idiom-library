@@ -1,24 +1,45 @@
 {
-  "updatedAt": "2026-12-24T04:28:30.666166+00:00",
+  "updatedAt": "2026-12-25T04:07:19.536753+00:00",
   "featured": [
+    {
+      "title": "Is luck random — or can you cultivate it?",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christian_busch_is_luck_random_or_can_you_cultivate_it",
+      "embed": "https://embed.ted.com/talks/christian_busch_is_luck_random_or_can_you_cultivate_it",
+      "guide": "运气到底是随机的，还是可以自己培养的？科学家 Christian Busch 结合自身经历，分享了如何通过发现偶然事件中的机会来创造更多好运。适合聊人生规划、心态调整或职场发展时参考。",
+      "points": [
+        {
+          "phrase": "serendipity",
+          "example": "有时候，一次偶然的相遇会带来意想不到的好运。"
+        },
+        {
+          "phrase": "cultivate luck",
+          "example": "她相信运气不是等来的，而是可以主动培养的。"
+        },
+        {
+          "phrase": "make the most of",
+          "example": "我们应该充分利用每一个出现在眼前的机会。"
+        }
+      ]
+    },
     {
       "title": "4 relationship traps that lead to burnout",
       "source": "TED",
       "link": "https://www.ted.com/talks/eric_quintane_4_relationship_traps_that_lead_to_burnout",
       "embed": "https://embed.ted.com/talks/eric_quintane_4_relationship_traps_that_lead_to_burnout",
-      "guide": "组织行为学研究者 Eric Quintane 基于跨行业的大规模研究，揭示了职场中四种容易导致倦怠的人际关系陷阱。这个演讲适合在聊工作压力、人际关系或自我调节时参考，能帮你识别那些悄悄消耗你的互动模式。",
+      "guide": "工作中的人际关系有时会悄悄消耗你的精力。组织行为学研究者 Eric Quintane 基于大规模研究，总结了四种容易导致职业倦怠的关系陷阱。适合聊职场沟通、人际关系或自我关怀时参考。",
       "points": [
         {
-          "phrase": "burn out",
-          "example": "长期加班又得不到支持，很容易让人 burn out。"
+          "phrase": "burnout",
+          "example": "长期加班和人际压力让他陷入了职业倦怠。"
         },
         {
           "phrase": "quietly drain",
-          "example": "有些社交看似无害，却在 quietly drain 你的精力。"
+          "example": "那些看似无害的日常互动，其实在悄悄消耗你的能量。"
         },
         {
           "phrase": "draw on research",
-          "example": "他在演讲中 draw on research 来解释这些陷阱。"
+          "example": "作者借鉴了多项研究来支持自己的观点。"
         }
       ]
     },
@@ -27,43 +48,22 @@
       "source": "TED",
       "link": "https://www.ted.com/talks/mark_rober_my_60_million_science_experiment",
       "embed": "https://embed.ted.com/talks/mark_rober_my_60_million_science_experiment",
-      "guide": "前 NASA 工程师、知名科学博主 Mark Rober 分享了他花费数年、投入巨资尝试将火星车送上火星的故事。演讲充满幽默和坚持，适合聊科技、创新、失败与坚持等话题时引用。",
+      "guide": "前 NASA 工程师、知名科普博主 Mark Rober 讲述了他投入巨资尝试将探测器送上火星的故事。演讲充满幽默和激情，适合聊科学探索、梦想坚持或科普教育时参考。",
       "points": [
         {
-          "phrase": "land a rover on Mars",
-          "example": "他们的目标是把一辆 rover 成功 land 到 Mars 上。"
+          "phrase": "land a rover",
+          "example": "他们团队花了数年时间才成功让火星车着陆。"
+        },
+        {
+          "phrase": "go all in",
+          "example": "为了这个项目，他决定全力以赴，投入全部积蓄。"
         },
         {
           "phrase": "turn into",
-          "example": "他从工程师 turn into 拥有百万订阅的科学博主。"
-        },
-        {
-          "phrase": "give it a shot",
-          "example": "即使希望渺茫，他也决定 give it a shot。"
-        }
-      ]
-    },
-    {
-      "title": "The 4-billion-year history of sound on Earth",
-      "source": "TED",
-      "link": "https://www.ted.com/talks/david_george_haskell_matthew_mikkelsen_the_4_billion_year_history_of_sound_on_earth",
-      "embed": "https://embed.ted.com/talks/david_george_haskell_matthew_mikkelsen_the_4_billion_year_history_of_sound_on_earth",
-      "guide": "生物学家 David George Haskell 和野外录音师 Matthew Mikkelsen 带你穿越 40 亿年，聆听地球声音的演变。从生命出现前的声音到现代自然声景，这个演讲适合聊自然、科学、声音或地球历史时使用，既有知识性又有沉浸感。",
-      "points": [
-        {
-          "phrase": "before life emerged",
-          "example": "你想知道 before life emerged 地球是什么声音吗？"
-        },
-        {
-          "phrase": "field recordist",
-          "example": "他是一名 field recordist，专门录制自然界的声音。"
-        },
-        {
-          "phrase": "tell the story of",
-          "example": "两位讲者用声音 tell the story of 地球的演化。"
+          "example": "他把一个疯狂的想法变成了现实。"
         }
       ]
     }
   ],
-  "allCount": 6
+  "allCount": 7
 }
