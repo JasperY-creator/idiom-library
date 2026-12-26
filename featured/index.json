@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-25T04:07:19.538613+00:00",
+  "updatedAt": "2026-12-26T04:05:05.893488+00:00",
   "issues": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "count": 3,
       "titles": [
+        "Is luck random — or can you cultivate it?",
         "4 relationship traps that lead to burnout",
-        "My $60 million science experiment",
+        "My $60 million science experiment"
+      ],
+      "slugs": [
+        "christian_busch_is_luck_random_or_can_you_cultivate_it",
+        "eric_quintane_4_relationship_traps_that_lead_to_burnout",
+        "mark_rober_my_60_million_science_experiment"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1,
+      "titles": [
         "The 4-billion-year history of sound on Earth"
       ],
       "slugs": [
-        "eric_quintane_4_relationship_traps_that_lead_to_burnout",
-        "mark_rober_my_60_million_science_experiment",
         "david_george_haskell_matthew_mikkelsen_the_4_billion_year_history_of_sound_on_earth"
       ]
     },
