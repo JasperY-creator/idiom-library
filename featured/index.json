@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-26T04:05:05.893488+00:00",
+  "updatedAt": "2026-12-27T03:47:32.841779+00:00",
   "issues": [
+    {
+      "date": "2026-12-26",
+      "count": 3,
+      "titles": [
+        "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+        "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
+        "How AI agents could change online shopping | Tom Gruber"
+      ],
+      "slugs": [
+        "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+        "tom_gruber_how_ai_agents_could_change_online_shopping"
+      ]
+    },
     {
       "date": "2026-12-25",
       "count": 3,
@@ -27,15 +41,11 @@
     },
     {
       "date": "2026-12-23",
-      "count": 3,
+      "count": 1,
       "titles": [
-        "The science behind dramatically better conversations",
-        "The 1-minute secret to forming a new habit",
         "Want someone to change? Ask this question"
       ],
       "slugs": [
-        "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
-        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
         "philip_jameson_want_someone_to_change_ask_this_question"
       ]
     },
@@ -85,14 +95,12 @@
     },
     {
       "date": "2026-12-11",
-      "count": 3,
+      "count": 2,
       "titles": [
-        "How AI agents could change online shopping",
         "AI broke cybersecurity — can it fix it?",
         "Ethereum's cofounder on the future of crypto and AI"
       ],
       "slugs": [
-        "tom_gruber_how_ai_agents_could_change_online_shopping",
         "mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it",
         "vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai"
       ]
