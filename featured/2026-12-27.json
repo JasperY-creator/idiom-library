@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-27T03:47:32.839474+00:00",
+  "featured": [
+    {
+      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "embed": "https://embed.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "guide": "演讲者结合心理学研究，揭秘高质量对话的秘诀——不是会说，而是会问。适合在聊人际关系、沟通技巧或职场交流时引用，帮你理解如何通过提问建立深度连接。",
+      "points": [
+        {
+          "phrase": "ask the right kinds of questions",
+          "example": "想要深入了解一个人，关键是要问对问题，而不是一直自己说。"
+        },
+        {
+          "phrase": "deeply connect with others",
+          "example": "她通过分享自己的脆弱经历，成功与听众建立了深层连接。"
+        },
+        {
+          "phrase": "more than just talking",
+          "example": "好的沟通不仅仅是说话，更是倾听和理解对方。"
+        }
+      ]
+    },
+    {
+      "title": "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "这个演讲分享了一个极其简单的方法，帮助你克服拖延、轻松养成新习惯。适合在聊自我提升、时间管理或克服惰性时参考，一分钟就能上手。",
+      "points": [
+        {
+          "phrase": "set a goal and start strong",
+          "example": "每年年初我都设定目标并强势开局，但往往坚持不到一个月。"
+        },
+        {
+          "phrase": "motivation runs out",
+          "example": "当动力耗尽时，习惯的力量才能帮你继续坚持下去。"
+        },
+        {
+          "phrase": "feelings of frustration and shame creep in",
+          "example": "一旦没完成计划，挫败感和羞愧感就会悄悄袭来，让你更想放弃。"
+        }
+      ]
+    },
+    {
+      "title": "Want someone to change? Ask this question | Philip Jameson",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "领导力专家分享了一个神奇的问题，能让你在说服别人时不再碰壁。适合在聊影响力、团队合作或说服技巧时使用，帮你理解如何让别人主动接受改变。",
+      "points": [
+        {
+          "phrase": "pitch smart ideas",
+          "example": "他在会上提出了一个很棒的想法，但没有人响应。"
+        },
+        {
+          "phrase": "be met with resistance",
+          "example": "如果你直接要求别人改变，往往会遇到阻力。"
+        },
+        {
+          "phrase": "get someone to change",
+          "example": "想让别人改变，关键不是说服，而是引导他们自己发现答案。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}

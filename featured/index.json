@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-27T03:47:32.841779+00:00",
+  "updatedAt": "2026-12-28T04:11:52.360006+00:00",
   "issues": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "count": 3,
       "titles": [
         "The science behind dramatically better conversations | Charles Duhigg (re-release)",
         "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
-        "How AI agents could change online shopping | Tom Gruber"
+        "Want someone to change? Ask this question | Philip Jameson"
       ],
       "slugs": [
         "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
         "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+        "philip_jameson_want_someone_to_change_ask_this_question"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1,
+      "titles": [
+        "How AI agents could change online shopping | Tom Gruber"
+      ],
+      "slugs": [
         "tom_gruber_how_ai_agents_could_change_online_shopping"
       ]
     },
@@ -37,16 +47,6 @@
       ],
       "slugs": [
         "david_george_haskell_matthew_mikkelsen_the_4_billion_year_history_of_sound_on_earth"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "count": 1,
-      "titles": [
-        "Want someone to change? Ask this question"
-      ],
-      "slugs": [
-        "philip_jameson_want_someone_to_change_ask_this_question"
       ]
     },
     {
