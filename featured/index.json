@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-29T05:31:09.640271+00:00",
+  "updatedAt": "2026-12-30T04:30:24.551765+00:00",
   "issues": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "count": 3,
       "titles": [
+        "Is AI turning us all into the same person? | Sandra Matz",
         "The award for best comedy wildlife photo goes to... | Tom Sullam",
-        "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
+        "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra"
+      ],
+      "slugs": [
+        "sandra_matz_is_ai_turning_us_all_into_the_same_person",
+        "tom_sullam_the_award_for_best_comedy_wildlife_photo_goes_to",
+        "jacob_collier_and_vso_school_of_music_orchestra_you_know_this_song_but_the_orchestra_doesn_t"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "count": 1,
+      "titles": [
         "The wildlife sanctuary you can visit from anywhere | Maya Higa"
       ],
       "slugs": [
-        "tom_sullam_the_award_for_best_comedy_wildlife_photo_goes_to",
-        "jacob_collier_and_vso_school_of_music_orchestra_you_know_this_song_but_the_orchestra_doesn_t",
         "maya_higa_the_wildlife_sanctuary_you_can_visit_from_anywhere"
       ]
     },

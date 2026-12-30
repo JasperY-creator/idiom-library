@@ -1,69 +1,69 @@
 {
-  "updatedAt": "2026-12-29T05:31:09.637445+00:00",
+  "updatedAt": "2026-12-30T04:30:24.549782+00:00",
   "featured": [
     {
-      "title": "Is AI turning us all into the same person? | Sandra Matz",
+      "title": "The science behind dramatically better conversations | Charles Duhigg",
       "source": "TED",
-      "link": "https://www.ted.com/talks/sandra_matz_is_ai_turning_us_all_into_the_same_person",
-      "embed": "https://embed.ted.com/talks/sandra_matz_is_ai_turning_us_all_into_the_same_person",
-      "guide": "我们越来越依赖AI做决定，但这样会不会让所有人的选择都变得千篇一律？心理学家Sandra Matz从算法如何影响我们的品味和决策出发，聊了聊个性化与同质化之间的微妙平衡。适合在讨论科技对日常生活的影响、或者AI与人类自主性时引用。",
+      "link": "https://www.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "embed": "https://embed.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "guide": "记者查尔斯·杜希格分享了如何通过问对问题来真正连接他人，而不是仅仅说话。这个演讲适合在聊沟通技巧、人际关系或职场交流时参考。",
       "points": [
         {
-          "phrase": "turn into",
-          "example": "过度依赖推荐算法可能会把我们变成同一个模子里刻出来的人。"
+          "phrase": "ask the right kinds of questions",
+          "example": "在聊天时，学会问对问题比一直说话更重要。"
         },
         {
-          "phrase": "rely on",
-          "example": "现在很多人做决定之前都会先问问AI的意见。"
+          "phrase": "deeply connect with others",
+          "example": "她通过分享自己的故事，与听众建立了深度的连接。"
         },
         {
-          "phrase": "the same person",
-          "example": "如果大家都用同样的算法，我们会不会慢慢变成同一个人？"
+          "phrase": "the key to ... is about more than just ...",
+          "example": "成功的关键不仅仅在于努力，还在于方法。"
         }
       ]
     },
     {
-      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam",
+      "title": "The 1-minute secret to forming a new habit | Christine Carter",
       "source": "TED",
-      "link": "https://www.ted.com/talks/tom_sullam_the_award_for_best_comedy_wildlife_photo_goes_to",
-      "embed": "https://embed.ted.com/talks/tom_sullam_the_award_for_best_comedy_wildlife_photo_goes_to",
-      "guide": "野生动物摄影奖的联合创始人Tom Sullam分享了一组让人笑出声的动物照片，同时讲了讲这些搞笑瞬间背后的自然故事。适合在聊幽默、摄影、或者用轻松方式关注自然保护的时候看。",
+      "link": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "embed": "https://embed.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+      "guide": "克里斯汀·卡特揭示了如何用一分钟的小改变来养成新习惯，避免动力耗尽后的挫败感。适合在聊个人成长、时间管理或目标设定时引用。",
       "points": [
         {
-          "phrase": "go to",
-          "example": "今年的最佳喜剧野生动物摄影奖颁给了一只表情特别逗的猫头鹰。"
+          "phrase": "set a goal",
+          "example": "每年年初，很多人都会设定新的目标。"
         },
         {
-          "phrase": "burst out laughing",
-          "example": "看到那只摔了个跟头的小熊，我忍不住笑出了声。"
+          "phrase": "motivation runs out",
+          "example": "刚开始时动力十足，但几周后动力就用完了。"
         },
         {
-          "phrase": "in the wild",
-          "example": "这些照片都是在野外抓拍到的，完全没法摆拍。"
+          "phrase": "feelings of frustration and shame creep in",
+          "example": "当计划失败时，挫败感和羞愧感就会悄悄袭来。"
         }
       ]
     },
     {
-      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
+      "title": "4 relationship traps that lead to burnout | Eric Quintane",
       "source": "TED",
-      "link": "https://www.ted.com/talks/jacob_collier_and_vso_school_of_music_orchestra_you_know_this_song_but_the_orchestra_doesn_t",
-      "embed": "https://embed.ted.com/talks/jacob_collier_and_vso_school_of_music_orchestra_you_know_this_song_but_the_orchestra_doesn_t",
-      "guide": "音乐人Jacob Collier走上台指挥一支管弦乐团，但乐手们完全不知道要演奏哪首歌。这个充满惊喜的现场实验，展示了音乐如何跨越陌生与熟悉，把所有人连接在一起。适合聊音乐、即兴创作、或者团队默契的时候看。",
+      "link": "https://www.ted.com/talks/eric_quintane_4_relationship_traps_that_lead_to_burnout",
+      "embed": "https://embed.ted.com/talks/eric_quintane_4_relationship_traps_that_lead_to_burnout",
+      "guide": "组织行为学研究者埃里克·昆塔内总结了职场中四种容易导致倦怠的人际关系陷阱。适合在讨论工作压力、团队合作或职场人际关系时参考。",
       "points": [
         {
-          "phrase": "walk onstage",
-          "example": "他走上舞台的时候，观众都屏住了呼吸。"
+          "phrase": "quietly burning you out",
+          "example": "那些看似无害的日常互动，可能正在悄悄让你筋疲力尽。"
         },
         {
-          "phrase": "have no idea",
-          "example": "乐手们完全不知道接下来要演奏什么曲子。"
+          "phrase": "draw on research",
+          "example": "他的观点基于对多个行业的大规模研究。"
         },
         {
-          "phrase": "join in",
-          "example": "当熟悉的旋律响起，全场观众都跟着一起哼了起来。"
+          "phrase": "lead to burnout",
+          "example": "长期加班和缺乏支持最终会导致职业倦怠。"
         }
       ]
     }
   ],
-  "allCount": 7
+  "allCount": 20
 }
