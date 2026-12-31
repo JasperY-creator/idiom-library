@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-30T04:30:24.551765+00:00",
+  "updatedAt": "2026-12-31T04:39:17.719804+00:00",
   "issues": [
+    {
+      "date": "2026-12-30",
+      "count": 3,
+      "titles": [
+        "The science behind dramatically better conversations | Charles Duhigg",
+        "The 1-minute secret to forming a new habit | Christine Carter",
+        "4 relationship traps that lead to burnout | Eric Quintane"
+      ],
+      "slugs": [
+        "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
+        "eric_quintane_4_relationship_traps_that_lead_to_burnout"
+      ]
+    },
     {
       "date": "2026-12-29",
       "count": 3,
@@ -27,15 +41,11 @@
     },
     {
       "date": "2026-12-27",
-      "count": 3,
+      "count": 1,
       "titles": [
-        "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-        "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
         "Want someone to change? Ask this question | Philip Jameson"
       ],
       "slugs": [
-        "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
-        "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
         "philip_jameson_want_someone_to_change_ask_this_question"
       ]
     },
@@ -51,15 +61,13 @@
     },
     {
       "date": "2026-12-25",
-      "count": 3,
+      "count": 2,
       "titles": [
         "Is luck random — or can you cultivate it?",
-        "4 relationship traps that lead to burnout",
         "My $60 million science experiment"
       ],
       "slugs": [
         "christian_busch_is_luck_random_or_can_you_cultivate_it",
-        "eric_quintane_4_relationship_traps_that_lead_to_burnout",
         "mark_rober_my_60_million_science_experiment"
       ]
     },
