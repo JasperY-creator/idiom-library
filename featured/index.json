@@ -1,16 +1,28 @@
 {
-  "updatedAt": "2026-12-31T04:39:17.719804+00:00",
+  "updatedAt": "2027-01-01T04:54:00.109032+00:00",
   "issues": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "count": 3,
       "titles": [
-        "The science behind dramatically better conversations | Charles Duhigg",
+        "The science behind dramatically better conversations",
+        "Is luck random — or can you cultivate it?",
+        "Want someone to change? Ask this question"
+      ],
+      "slugs": [
+        "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+        "christian_busch_is_luck_random_or_can_you_cultivate_it",
+        "philip_jameson_want_someone_to_change_ask_this_question"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "count": 2,
+      "titles": [
         "The 1-minute secret to forming a new habit | Christine Carter",
         "4 relationship traps that lead to burnout | Eric Quintane"
       ],
       "slugs": [
-        "charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
         "christine_carter_the_1_minute_secret_to_forming_a_new_habit",
         "eric_quintane_4_relationship_traps_that_lead_to_burnout"
       ]
@@ -40,16 +52,6 @@
       ]
     },
     {
-      "date": "2026-12-27",
-      "count": 1,
-      "titles": [
-        "Want someone to change? Ask this question | Philip Jameson"
-      ],
-      "slugs": [
-        "philip_jameson_want_someone_to_change_ask_this_question"
-      ]
-    },
-    {
       "date": "2026-12-26",
       "count": 1,
       "titles": [
@@ -61,13 +63,11 @@
     },
     {
       "date": "2026-12-25",
-      "count": 2,
+      "count": 1,
       "titles": [
-        "Is luck random — or can you cultivate it?",
         "My $60 million science experiment"
       ],
       "slugs": [
-        "christian_busch_is_luck_random_or_can_you_cultivate_it",
         "mark_rober_my_60_million_science_experiment"
       ]
     },

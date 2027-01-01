@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-31T04:39:17.717944+00:00",
+  "featured": [
+    {
+      "title": "The science behind dramatically better conversations",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "embed": "https://embed.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025",
+      "guide": "记者兼作家 Charles Duhigg 揭示了深度连接他人的关键不在于说，而在于问对问题。他分享了三种对话类型以及如何识别并匹配对方的对话需求，适合在聊人际关系、沟通技巧或职场交流时引用。",
+      "points": [
+        {
+          "phrase": "ask the right kinds of questions",
+          "example": "想要深入了解一个人，关键是要问对类型的问题。"
+        },
+        {
+          "phrase": "deeply connect with others",
+          "example": "真诚的倾听能帮助你与他人建立深度的连接。"
+        },
+        {
+          "phrase": "match the conversation type",
+          "example": "有效的沟通需要你识别并匹配对方当下的对话类型。"
+        }
+      ]
+    },
+    {
+      "title": "Is luck random — or can you cultivate it?",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/christian_busch_is_luck_random_or_can_you_cultivate_it",
+      "embed": "https://embed.ted.com/talks/christian_busch_is_luck_random_or_can_you_cultivate_it",
+      "guide": "科学家 Christian Busch 在经历洛杉矶山火失去家园后，开始研究“偶然力”与“霉运”的区别。他分享了如何通过培养敏锐的观察力和建立连接来主动创造好运，适合聊人生规划、心态调整或机遇把握时参考。",
+      "points": [
+        {
+          "phrase": "cultivate luck",
+          "example": "运气并非完全随机，你可以通过积极社交和保持好奇来培养自己的好运。"
+        },
+        {
+          "phrase": "encounter the opposite of serendipity",
+          "example": "当他失去房子时，他遭遇了与意外好运完全相反的事情。"
+        },
+        {
+          "phrase": "turn a chance encounter into an opportunity",
+          "example": "善于把握偶然相遇的人，往往能把一次闲聊变成宝贵的机会。"
+        }
+      ]
+    },
+    {
+      "title": "Want someone to change? Ask this question",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "embed": "https://embed.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question",
+      "guide": "领导力专家 Philip Jameson 探讨了为什么让别人改变如此困难，并分享了一个简单却有力的问题，能帮助你在工作中推动他人接受新想法。这个演讲适合在聊说服技巧、团队合作或教育方法时引用。",
+      "points": [
+        {
+          "phrase": "pitch a smart idea",
+          "example": "他在会上提出了一个聪明的想法，但没人响应。"
+        },
+        {
+          "phrase": "meet with resistance",
+          "example": "当你试图改变别人的习惯时，往往会遇到阻力。"
+        },
+        {
+          "phrase": "ask this question",
+          "example": "与其直接给建议，不如先问这个问题来引导对方思考。"
+        }
+      ]
+    }
+  ],
+  "allCount": 20
+}
