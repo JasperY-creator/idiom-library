@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2027-01-01T04:54:00.106467+00:00",
+  "featured": [
+    {
+      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t",
+      "embed": "https://embed.ted.com/talks/alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t",
+      "guide": "演讲者Alex Rosenthal讲述了自己无法在脑海中形成画面（心盲症）的奇特体验，并探讨了人类想象力的多样性。适合在聊到大脑、感知差异或自我认知时引用，轻松有趣又涨知识。",
+      "points": [
+        {
+          "phrase": "picture things in your mind",
+          "example": "你能在脑海里想象出那个场景吗？"
+        },
+        {
+          "phrase": "crash-lands on a planet",
+          "example": "飞船坠毁在一个星球上，然后呢？"
+        },
+        {
+          "phrase": "visualize this scene",
+          "example": "试着把这个画面可视化，你看到了什么？"
+        }
+      ]
+    },
+    {
+      "title": "How I set myself free | Keke Palmer (re-release)",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/keke_palmer_how_i_set_myself_free",
+      "embed": "https://embed.ted.com/talks/keke_palmer_how_i_set_myself_free",
+      "guide": "多栖艺人Keke Palmer分享了她如何摆脱他人期待、活出真实自我的成长故事。话题贴近个人成长与自我接纳，适合在聊到人生选择、身份认同或心理健康时参考。",
+      "points": [
+        {
+          "phrase": "set myself free",
+          "example": "我终于把自己从那些束缚中解放出来了。"
+        },
+        {
+          "phrase": "master the art of performing",
+          "example": "她掌握了表演的艺术，无论是在舞台上还是生活中。"
+        },
+        {
+          "phrase": "carried my family out",
+          "example": "这些技能帮助我的家庭走出了困境。"
+        }
+      ]
+    },
+    {
+      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/emmanuel_lagarrigue_why_your_best_investment_choice_is_to_go_clean",
+      "embed": "https://embed.ted.com/talks/emmanuel_lagarrigue_why_your_best_investment_choice_is_to_go_clean",
+      "guide": "气候投资人Emmanuel Lagarrigue提出，应对气候变化不一定要付出代价，反而可能是最好的投资选择。内容涉及环保与商业，适合在聊到可持续生活、绿色经济或未来趋势时使用。",
+      "points": [
+        {
+          "phrase": "come at a cost",
+          "example": "很多人认为解决气候问题必须付出代价。"
+        },
+        {
+          "phrase": "best investment choice",
+          "example": "选择清洁能源可能是你最好的投资选择。"
+        },
+        {
+          "phrase": "go clean",
+          "example": "越来越多的公司开始转向清洁发展。"
+        }
+      ]
+    }
+  ],
+  "allCount": 6
+}

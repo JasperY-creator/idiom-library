@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-01T04:54:00.109032+00:00",
+  "updatedAt": "2027-01-02T04:24:48.228854+00:00",
   "issues": [
+    {
+      "date": "2027-01-01",
+      "count": 3,
+      "titles": [
+        "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+        "How I set myself free | Keke Palmer (re-release)",
+        "Why your best investment choice is to go clean | Emmanuel Lagarrigue"
+      ],
+      "slugs": [
+        "alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t",
+        "keke_palmer_how_i_set_myself_free",
+        "emmanuel_lagarrigue_why_your_best_investment_choice_is_to_go_clean"
+      ]
+    },
     {
       "date": "2026-12-31",
       "count": 3,

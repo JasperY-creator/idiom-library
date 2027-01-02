@@ -1,69 +1,69 @@
 {
-  "updatedAt": "2027-01-01T04:54:00.106467+00:00",
+  "updatedAt": "2027-01-02T04:24:48.225144+00:00",
   "featured": [
     {
-      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+      "title": "The simple habit for a happier social life",
+      "source": "TED",
+      "link": "https://www.ted.com/talks/nicholas_epley_the_simple_habit_for_a_happier_social_life",
+      "embed": "https://embed.ted.com/talks/nicholas_epley_the_simple_habit_for_a_happier_social_life",
+      "guide": "行为科学家 Nicholas Epley 分享了一个简单却常被忽略的习惯：主动与陌生人或熟人开启对话。他通过实验证明，我们往往低估了社交互动带来的快乐。适合在聊人际关系、社恐或日常小确幸时引用。",
+      "points": [
+        {
+          "phrase": "wired for connection",
+          "example": "人类天生就渴望连接，所以孤独感才会如此伤人。"
+        },
+        {
+          "phrase": "reach out to",
+          "example": "别犹豫，主动联系那个你想念的朋友吧。"
+        },
+        {
+          "phrase": "underestimate the pleasure",
+          "example": "我们常常低估了与陌生人简短交谈带来的愉悦感。"
+        }
+      ]
+    },
+    {
+      "title": "Can you picture things in your mind? I can't",
       "source": "TED",
       "link": "https://www.ted.com/talks/alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t",
       "embed": "https://embed.ted.com/talks/alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t",
-      "guide": "演讲者Alex Rosenthal讲述了自己无法在脑海中形成画面（心盲症）的奇特体验，并探讨了人类想象力的多样性。适合在聊到大脑、感知差异或自我认知时引用，轻松有趣又涨知识。",
+      "guide": "Alex Rosenthal 讲述了自己无法在脑海中形成画面（心盲症）的经历，并探讨了人类想象力的多样性。这个演讲轻松有趣，适合聊大脑、认知差异或自我发现的话题。",
       "points": [
         {
-          "phrase": "picture things in your mind",
-          "example": "你能在脑海里想象出那个场景吗？"
+          "phrase": "picture this",
+          "example": "想象一下：一艘火箭坠毁在星球上，你会看到什么？"
         },
         {
-          "phrase": "crash-lands on a planet",
-          "example": "飞船坠毁在一个星球上，然后呢？"
+          "phrase": "in my mind's eye",
+          "example": "在我的脑海里，我完全看不到任何画面。"
         },
         {
-          "phrase": "visualize this scene",
-          "example": "试着把这个画面可视化，你看到了什么？"
+          "phrase": "wrap your head around",
+          "example": "很多人很难理解有人竟然无法在脑中想象图像。"
         }
       ]
     },
     {
-      "title": "How I set myself free | Keke Palmer (re-release)",
+      "title": "I taught rats to drive. They taught me to enjoy the ride",
       "source": "TED",
-      "link": "https://www.ted.com/talks/keke_palmer_how_i_set_myself_free",
-      "embed": "https://embed.ted.com/talks/keke_palmer_how_i_set_myself_free",
-      "guide": "多栖艺人Keke Palmer分享了她如何摆脱他人期待、活出真实自我的成长故事。话题贴近个人成长与自我接纳，适合在聊到人生选择、身份认同或心理健康时参考。",
+      "link": "https://www.ted.com/talks/kelly_lambert_i_taught_rats_to_drive_they_taught_me_to_enjoy_the_ride",
+      "embed": "https://embed.ted.com/talks/kelly_lambert_i_taught_rats_to_drive_they_taught_me_to_enjoy_the_ride",
+      "guide": "神经科学家 Kelly Lambert 分享了她训练老鼠开小车的趣事，并从中发现了关于快乐和期待的深刻道理。演讲幽默又温暖，适合聊动物行为、幸福感或工作与生活平衡时使用。",
       "points": [
         {
-          "phrase": "set myself free",
-          "example": "我终于把自己从那些束缚中解放出来了。"
+          "phrase": "enjoy the ride",
+          "example": "生活不必总是直奔终点，有时要学会享受过程。"
         },
         {
-          "phrase": "master the art of performing",
-          "example": "她掌握了表演的艺术，无论是在舞台上还是生活中。"
+          "phrase": "look forward to",
+          "example": "老鼠在期待奖励时显得更快乐，这提醒我们要对好事保持期待。"
         },
         {
-          "phrase": "carried my family out",
-          "example": "这些技能帮助我的家庭走出了困境。"
-        }
-      ]
-    },
-    {
-      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "source": "TED",
-      "link": "https://www.ted.com/talks/emmanuel_lagarrigue_why_your_best_investment_choice_is_to_go_clean",
-      "embed": "https://embed.ted.com/talks/emmanuel_lagarrigue_why_your_best_investment_choice_is_to_go_clean",
-      "guide": "气候投资人Emmanuel Lagarrigue提出，应对气候变化不一定要付出代价，反而可能是最好的投资选择。内容涉及环保与商业，适合在聊到可持续生活、绿色经济或未来趋势时使用。",
-      "points": [
-        {
-          "phrase": "come at a cost",
-          "example": "很多人认为解决气候问题必须付出代价。"
-        },
-        {
-          "phrase": "best investment choice",
-          "example": "选择清洁能源可能是你最好的投资选择。"
-        },
-        {
-          "phrase": "go clean",
-          "example": "越来越多的公司开始转向清洁发展。"
+          "phrase": "take a step back",
+          "example": "从繁忙的工作中退一步，观察小动物如何教会我们快乐。"
         }
       ]
     }
   ],
-  "allCount": 6
+  "allCount": 10
 }
